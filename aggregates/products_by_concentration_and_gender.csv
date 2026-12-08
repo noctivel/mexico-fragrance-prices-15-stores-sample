@@ -1,0 +1,35 @@
+concentration,gender,rows
+Not stated,Not stated,8538
+Not stated,women,5637
+Not stated,men,2580
+Not stated,unisex,2228
+eau_fraiche,women,422
+eau_fraiche,unisex,120
+eau_fraiche,Not stated,70
+eau_fraiche,men,47
+edc,men,845
+edc,Not stated,547
+edc,women,531
+edc,unisex,269
+edp,women,29417
+edp,men,12247
+edp,unisex,11408
+edp,Not stated,2622
+edt,men,11894
+edt,women,8697
+edt,unisex,2063
+edt,Not stated,1431
+elixir,men,203
+elixir,women,103
+elixir,unisex,54
+elixir,Not stated,34
+extrait,unisex,775
+extrait,men,478
+extrait,women,431
+extrait,Not stated,181
+other,women,29
+other,men,3
+parfum,women,9210
+parfum,men,4864
+parfum,unisex,3165
+parfum,Not stated,1340

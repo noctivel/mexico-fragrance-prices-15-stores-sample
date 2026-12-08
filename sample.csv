@@ -1,0 +1,451 @@
+id,store,brand,line,concentration,gender,size_ml,gtin14,price,list_price,currency,availability,collected_at,first_collected_at,days_observed,flag_tester,flag_gift_set,flag_sample_or_mini,flag_dupe,flag_body_product,flag_home_fragrance,flag_accessory,flag_unboxed,flag_no_price,flag_price_low,flag_price_high,flag_list_below_price,flag_no_size,flag_size_anomaly,flag_barcode_not_gtin,flag_barcode_check_digit,flag_gtin14_check_digit_added,flag_barcode_shared,flag_brand_missing,flag_stale,flag_delisted,flag_line_truncated
+NV-fb384be3bdea801c,Amazon México,Baluue,Botella De De De Recargable Para Fragrancias Para y Decoración El Diseño,,,,,445.09,,MXN,,2026-07-18 09:49:12,2026-07-18 09:49:12,1,0,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,1,0,1
+NV-e6f02f0dbbfabaa9,Amazon México,Boss,Alive Absolu Intense Women,edp,women,50,,1728.73,2400,MXN,,2026-11-23 16:33:55,2026-07-18 09:49:02,34,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-c7828ecd7050bca9,Amazon México,botella,Mini atomizadora portátil recargable de de bolsa de repuesto para viajes y,,,,,216.21,,MXN,,2026-08-25 13:22:27,2026-07-18 09:49:10,2,0,0,1,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,1,0,1
+NV-90f8b335e9fc3368,Amazon México,Cuba,City Las Vegas 1.17 Ounce,edp,women,,,968.43,,MXN,,2026-10-23 21:24:13,2026-07-18 09:49:13,26,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0
+NV-7aa69466cd5113a1,Amazon México,Cyzone,Sweet Black Exclusive de Aroma Oriental Dulce,edp,women,50,,153,,MXN,,2026-11-29 05:35:14,2026-07-18 09:49:02,56,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-ac30c27e989f6b94,Amazon México,Diane Castel,Collection Privee Ciel Dargent,edp,women,50.27,,566.53,,MXN,,2026-07-18 09:49:07,2026-07-18 09:49:07,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+NV-637c954357717c0c,Amazon México,Dolce,es una INSPIRACIÓN de LA VIDA ES BELLA Aroma Exquisito y Duradero con Deliciosas,edp,women,100,,499,,MXN,,2026-11-29 05:33:32,2026-07-18 09:49:04,21,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+NV-b26b99fe337dd658,Amazon México,Dolce & Gabbana,Light Blue,edt,,125,,1718,1933.03,MXN,,2026-11-17 23:37:27,2026-07-19 21:50:06,10,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-343e9e631447f2a2,Amazon México,Elizabeth Arden,5Th Avenue 1 count,,women,,,389.63,,MXN,,2026-10-10 19:17:06,2026-10-01 17:51:09,4,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0
+NV-0a6b6f2b4598be91,Amazon México,Fraiche,AL 33% MCHRIS POIS 01 00742A LILIANA,,women,60,,205,,MXN,,2026-07-18 09:49:09,2026-07-18 09:49:09,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+NV-d6d1c466a07495c7,Amazon México,Genérico,Mini Sólido Sólido personal portátil personal bálsamo sólido pequeño de bálsamo,,women,,,127.87,,MXN,,2026-07-18 09:49:07,2026-07-18 09:49:07,1,0,0,1,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,1
+NV-3b19e7bfb53f93e7,Amazon México,Gres,Cabonite Frgldy,edt,,29.57,,618.81,,MXN,,2026-11-16 14:46:37,2026-11-16 14:46:37,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-52c636a06f7a3b27,Amazon México,GUESS,Parlux IP,edt,men,73.93,,684.08,,MXN,,2026-07-18 09:49:09,2026-07-18 09:49:09,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+NV-996fcf70e88e6766,Amazon México,Kenzo,Jungle 3.4 Ounce,edp,,,,774.46,,MXN,,2026-11-29 05:41:28,2026-07-18 09:49:06,64,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+NV-113b139acb702fcf,Amazon México,Lattafa,Oud Mood Reminiscence,edp,unisex,100.55,,359,,MXN,,2026-11-29 00:22:27,2026-08-15 04:07:15,34,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-721cfad1d63d4022,Amazon México,Maison Francis Kurkdjian,Gentle Fluidity Gold,edp,,71,,8000,,MXN,,2026-07-18 09:49:07,2026-07-18 09:49:07,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+NV-d0c573638d2ff88e,Amazon México,Marc Jacobs,Honey,edp,women,,,1069,,MXN,,2026-11-20 20:17:26,2026-07-18 09:49:05,41,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+NV-0aba694c2784a544,Amazon México,minkissy,Botellas De Vacías Funda De Neopreno De Contenedor Portátil Para Cosméticos,,,,,246.19,,MXN,,2026-07-18 09:49:16,2026-07-18 09:49:16,1,0,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,1,0,1
+NV-daa7345d7007b20a,Amazon México,Montale,Aoud Forest,edp,,97.59,,2900,,MXN,,2026-09-15 13:37:55,2026-08-18 04:15:20,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+NV-b0282d02b1db9142,Amazon México,N.C.P,Olfactive Leather & Vetiver Facet 701,edp,,50,,755.82,,MXN,,2026-11-10 19:38:15,2026-07-18 09:49:09,5,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-4b1b4642a6b30351,Amazon México,Para,Fresco Y Duradero Grupo Pequeño A,,women,50,,131.18,,MXN,,2026-08-29 13:28:25,2026-07-18 09:49:13,7,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+NV-7135ec1c08f74ed8,Amazon México,Plafope,Caja Organizadora para Aceites Esenciales Base Circular de 13.6 Cm Soporte para,,,,,168.89,,MXN,,2026-11-12 15:33:12,2026-11-12 15:33:12,1,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,1
+NV-8b40fec5ece51f5f,Amazon México,Protector,Botellas Vacías Cubierta Protectora De Silicona Para Cubierta Anticaídas Para,,,,,145.65,,MXN,,2026-09-12 03:10:40,2026-08-15 04:01:09,4,0,1,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,1,0,1
+NV-d4e6e3d6d6c37a37,Amazon México,Roze Parfums,inspirado en BRIGHT CRYSTAL ABSOLU VERSACHE BY DUPE Elegante y versátil Larga,,unisex,100,,559,,MXN,,2026-11-24 18:13:30,2026-11-24 18:13:30,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+NV-4a6b813a0fe46d3f,Amazon México,Victoria's Secret,Temptation Shimmer con brillos,,,,,649,,MXN,,2026-11-29 05:31:45,2026-07-18 09:49:02,16,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+NV-16b3cb3bbef2293e,Amazon México,Xerjoff,Uden Overdose 1.7 Ounce,parfum,unisex,50,,6550,,MXN,,2026-11-04 03:33:59,2026-07-18 09:49:07,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-cfdf96ed59b77758,Amazon México,Younger,With You Aroma floral y afrutado Notas de salida de frambuesa limón y neroli,edp,women,,,921.11,,MXN,,2026-10-29 23:53:40,2026-07-18 09:49:12,8,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,1
+NV-a078dfee1b455ace,Amazon México,Zara,Man Blue Spirit,edt,men,,,899,,MXN,,2026-10-19 20:34:56,2026-09-30 16:02:35,4,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0
+NV-4c85df04338c4db8,Amazon México,Zermat,Stefanni de Larga Duración Floral y Afrutada con notas de Jazmín y Frutas,,women,60,,444.9,,MXN,,2026-10-19 20:22:44,2026-07-18 09:49:11,22,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1
+NV-6c950f39a9777c5a,Amazon México,,1 2 3 Unidades Roll On Aceite Aromático Portátil Para Viajes Con Un Dulce Aroma,,women,,,109.99,,MXN,,2026-11-29 05:35:12,2026-11-29 05:34:26,1,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,1,0,0,1
+NV-5ca873834a653913,Amazon México,,Botellas De Recargables Vidrio Portátiles Para Viaje,,,,,128.79,,MXN,,2026-07-18 09:49:12,2026-07-18 09:49:12,1,0,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,1,1,0,0
+NV-44dfb36b3358b65a,Farmacias Benavides,Be,Grisi Fresh,,,250,07501022140734,95,95,MXN,in_stock,2026-12-07 18:55:01,2026-07-17 16:41:00,98,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-4b303b86256d79cb,Farmacias Benavides,Be,Grisi Glow,,,250,00810120501420,95,95,MXN,in_stock,2026-12-07 18:55:01,2026-07-17 16:41:00,98,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-d79d419ed82f2aff,Farmacias Benavides,Bio scents,Men Society body,eau_fraiche,men,200,07500312048439,97,97,MXN,in_stock,2026-12-07 18:55:01,2026-07-17 16:41:00,98,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-eff836b3c62fc87c,Farmacias Benavides,Bioscents,Corporal Love Joy Freesia,,,250,07500312079495,129,129,MXN,in_stock,2026-12-07 18:55:01,2026-07-17 16:41:00,98,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-bf6db9d8a9d70c36,Farmacias Benavides,Bioscents,Hello Kitty Love Joy Frutos,,,250,07502310640950,145,145,MXN,in_stock,2026-12-07 18:55:01,2026-07-17 16:41:00,98,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-4b816a856ce4df1e,Farmacias Benavides,Bioscents,Hello Kitty Love Joy Manzana,,,250,07502310640943,145,145,MXN,in_stock,2026-12-07 18:55:01,2026-07-17 16:41:00,98,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-601af85e09197af8,Farmacias Benavides,Bioscents,Vanilla Babe Love Joy,eau_fraiche,,250,07500312079488,129,129,MXN,in_stock,2026-12-07 18:55:01,2026-07-17 16:41:00,98,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-d4af6802076fa6d0,Farmacias Benavides,Bioscents Men Society,Titanium Ice Body,eau_fraiche,,60,07500312088183,56,56,MXN,in_stock,2026-08-18 04:13:41,2026-07-17 16:41:00,11,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+NV-6d86050c5727cf3f,Farmacias Benavides,Bioscents Pleasures,Vainilla Delicia Brisa Corporal,eau_fraiche,,60,07500312087421,56,56,MXN,in_stock,2026-08-18 04:13:41,2026-07-17 16:41:00,11,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+NV-e2254c468bdf31f6,Farmacias Benavides,Bodycology,Cherry Blossom,eau_fraiche,,237,00885645050937,125,125,MXN,in_stock,2026-12-07 18:55:01,2026-07-17 16:41:00,98,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-843aea15f2b01435,Farmacias Benavides,BodyMist,Titanium Ice,,,200,07500312076494,97,97,MXN,in_stock,2026-12-07 18:55:01,2026-07-17 16:41:00,98,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-0763ca466010f13e,Farmacias Benavides,Grisi Men,Body Dark Musk,eau_fraiche,,240,00037836041044,119,119,MXN,in_stock,2026-12-07 18:55:01,2026-11-20 19:02:22,13,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-bcea5dfce9bbf301,Farmacias Benavides,Grisi Men,Body Oficial Selección Mexicana,eau_fraiche,,240,00850040940459,126,126,MXN,in_stock,2026-08-18 04:13:41,2026-07-17 16:41:00,11,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+NV-c6dd32ccc054a9a9,Farmacias Benavides,Grisi Men,Body Sport,eau_fraiche,,240,00037836040764,119,119,MXN,in_stock,2026-12-07 18:55:01,2026-11-20 19:02:22,13,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-cea230c7b27dc807,Farmacias Benavides,Juicy Couture,Viva La Juicy Glace,,,236,00719346842358,269,269,MXN,in_stock,2026-12-07 18:55:01,2026-07-17 16:41:00,98,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-a73c2cea27dc14f8,Farmacias Benavides,Juicy Couture,Viva La Juicy Noir,,,236,00719346842334,269,269,MXN,in_stock,2026-12-07 18:55:01,2026-07-17 16:41:00,98,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-196019acecc54cf2,Farmacias Benavides,Juicy Couture,Viva La Juicy Rose,,,236,00719346842327,269,269,MXN,in_stock,2026-12-07 18:55:01,2026-07-17 16:41:00,98,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-f2c988e3678815e0,Farmacias Benavides,Pacifica,Mist Silver,,,75,07503040097366,69,69,MXN,in_stock,2026-12-07 18:55:01,2026-07-17 16:41:00,98,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-6ca2c004b66610bf,Chedraui,Azzaro,The Most Wanted Ed,,men,100,03614274129281,965,965,MXN,in_stock,2026-11-29 19:41:37,2026-11-19 12:56:55,10,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-82941957af8ffbb5,Chedraui,Beauty Scents,Dreamy Petals,,,125,07502310642138,25,25,MXN,out_of_stock,2026-10-26 22:26:32,2026-07-18 08:59:23,66,0,0,0,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0
+NV-da63934f938930a3,Chedraui,Biomen,Amber & Leather,,,250,07502286424714,99,99,MXN,in_stock,2026-11-29 19:41:34,2026-07-18 08:59:23,97,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-ea0c2f25121b9636,Chedraui,Bioscents,Body Men Society Iron Power,,men,200,07500312048439,89,89,MXN,in_stock,2026-11-29 19:41:31,2026-07-18 08:59:23,97,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-8b16cce15ad16850,Chedraui,Bioscents,Corporal Watermelon Vibes,,,250,17502310640445,89,89,MXN,in_stock,2026-11-29 19:41:31,2026-07-18 08:59:23,97,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-618fb88e0e3fd865,Chedraui,Bioscents,y Agua Micelar Love Joy Juicy Breeze,,,,07502310641575,179,179,MXN,out_of_stock,2026-10-26 22:26:32,2026-07-18 08:59:23,66,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0
+NV-64dbc2a7dd125899,Chedraui,Bod Man,Corporal Most Wanted,,,236,00026169051653,94,94,MXN,in_stock,2026-11-29 19:41:21,2026-07-18 08:59:23,97,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-13105f45ee508431,Chedraui,Body Fantasies,Pink Sweat Pea,,women,94,20026169230717,52,52,MXN,out_of_stock,2026-10-26 22:26:44,2026-07-18 08:59:23,65,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+NV-f54154e905b7d5a1,Chedraui,Body Fantasies,Strawberry,,women,236,20026169339557,90,90,MXN,in_stock,2026-11-29 19:41:21,2026-07-18 08:59:23,97,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-d4b1272e61197cc6,Chedraui,Body Fantasies,Sweet Sunrise,,women,94,,52,52,MXN,out_of_stock,2026-10-26 22:26:44,2026-07-18 08:59:23,64,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+NV-94dbc63d4c5c0587,Chedraui,Brut,Classic y c u,parfum,men,,17502311690388,191,191,MXN,out_of_stock,2026-10-26 22:26:36,2026-07-18 08:59:23,66,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0
+NV-4b98599dc0e24feb,Chedraui,Carlo Corinto,One Man,,men,100,07501095633362,999,999,MXN,in_stock,2026-11-29 19:41:41,2026-07-18 08:59:23,97,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-424fe2ed6d42cd91,Chedraui,Chupa Chups,Mango,,women,200,00750626792321,75,75,MXN,in_stock,2026-09-02 13:52:16,2026-07-18 08:59:23,20,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+NV-fbc51d1dd8e35557,Chedraui,Grisi,Be Fresh,,women,250,07501022140734,92,92,MXN,in_stock,2026-11-29 19:41:31,2026-07-18 08:59:23,83,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-b7035bad1e7290ae,Chedraui,Hickok,Body Fragance Espresso,,men,,17502286422700,99,99,MXN,in_stock,2026-11-29 19:41:27,2026-07-18 08:59:23,97,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+NV-5ea337e6b636b5e2,Chedraui,Hickok,Body Fragance Gin,,men,180,07502286422475,99,99,MXN,in_stock,2026-11-29 19:41:34,2026-07-18 08:59:23,97,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-b4ede1770492d11d,Chedraui,Jean Naté,Cuerpo,,women,236,10309979845023,149,149,MXN,out_of_stock,2026-11-29 19:41:49,2026-07-18 08:59:23,87,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-1d37cc8f19f9a896,Chedraui,Jean Naté,Verbena Mint con2,,,,07501015958469,277,277,MXN,in_stock,2026-11-29 19:41:37,2026-07-18 08:59:23,97,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+NV-b38e305b6c9e0e21,Chedraui,Jesús del Pozo,Halloween Man,edt,men,125,08431754462516,850,850,MXN,in_stock,2026-11-29 19:41:34,2026-07-18 08:59:23,92,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-75b579e29231706a,Chedraui,Jesús del Pozo,Halloween Man Rock On,edt,men,125,08431754502519,810,810,MXN,in_stock,2026-11-29 19:41:34,2026-07-18 08:59:23,86,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-ebfafc00e2cb5e00,Chedraui,Love Joy,Vanilla Babe,,women,250,07500312079488,119,119,MXN,in_stock,2026-11-29 19:41:31,2026-07-18 08:59:23,97,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-2ea6646b36c9f92d,Chedraui,Maison Bloom,Dreams Eau Corporal,edp,,,07503056266077,74.11,74.11,MXN,in_stock,2026-08-01 05:05:15,2026-07-18 08:59:23,7,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0
+NV-bd8e0d70f72a2781,Chedraui,Men's Olympus,Retro Party Beauty Scents,,men,125,07502310640165,25,25,MXN,out_of_stock,2026-10-26 22:26:36,2026-07-18 08:59:23,66,0,0,0,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0
+NV-0e7869808bd7a48a,Chedraui,Nautica,Classic,edt,men,100,03661163904016,400,400,MXN,in_stock,2026-11-29 19:41:34,2026-07-18 08:59:22,97,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-b58a6cc67eb2f894,Chedraui,Paco Rabanne,Invictus,edt,men,100,03349668515660,1949,1949,MXN,in_stock,2026-11-29 19:41:34,2026-07-18 08:59:23,97,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-30e36ac8c0d9554d,Chedraui,Paris Hilton,Can,,women,236,10883991088960,209,209,MXN,in_stock,2026-11-29 19:41:31,2026-07-18 08:59:23,85,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-8051a47035c54074,Chedraui,Perry Ellis,Reserve,edp,men,100,03608940510251,599,599,MXN,in_stock,2026-11-29 19:41:45,2026-07-18 08:59:23,97,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-1cc4176b5f3854a0,Chedraui,Tommy Hilfiger,Impact Together,edt,men,100,07640496671211,1249,1249,MXN,in_stock,2026-11-29 19:41:41,2026-07-18 08:59:23,85,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-c9625360f91b8f2b,Chedraui,Versace,Eros Energy,parfum,men,100,08011003890804,1885,1885,MXN,in_stock,2026-11-29 19:41:37,2026-11-19 12:56:55,10,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-5cc7b3bb217a10ee,Chedraui,Yuya,Vainilla,,women,236,07506110653264,189,189,MXN,in_stock,2026-11-29 19:41:31,2026-08-01 04:30:59,91,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-812bd883dabeffb4,Coppel,Akro,Malt,edp,women,100,,3301,3708,MXN,in_stock,2026-11-29 20:15:42,2026-08-27 13:21:30,41,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-1f65497279a709e9,Coppel,Anfar,Artisan Oud,extrait,men,100,,1553,1848,MXN,in_stock,2026-10-29 03:52:07,2026-08-15 18:11:41,38,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+NV-a9587df7574c9337,Coppel,Azzaro,Fun,edt,men,100,,901,1001,MXN,in_stock,2026-10-29 03:20:49,2026-08-27 13:29:16,37,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+NV-0741c69940ca6fef,Coppel,Bentley,Azure,edt,men,100,,979,1208,MXN,in_stock,2026-10-29 03:54:33,2026-08-15 18:57:50,34,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+NV-c7794bfe8855e87f,Coppel,CA Perfume,Ca Alexandria Ámbar Amaderado,edp,women,50,,1196,1423,MXN,in_stock,2026-10-29 03:33:09,2026-08-27 13:36:52,30,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+NV-3c4905d1a97491eb,Coppel,Carlo Corinto,,edt,men,100,,1018,1499,MXN,in_stock,2026-11-29 20:55:58,2026-08-18 04:31:07,42,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-99ad9393c2c0aefd,Coppel,Demeter,Dark Roses,parfum,women,120,,2185,2482,MXN,in_stock,2026-09-01 13:23:59,2026-08-27 01:44:35,5,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+NV-6c136cc203eac936,Coppel,Emanuel Ungaro,Ungaro,edp,women,100,,906,995,MXN,in_stock,2026-10-29 04:14:31,2026-08-27 01:35:08,39,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+NV-0dbee571728dfc9e,Coppel,Geparlys,King Iii,edp,men,100,,729,793,MXN,in_stock,2026-11-29 20:26:36,2026-08-27 13:21:54,40,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-b13f9d7dbc994bcf,Coppel,Giorgio Armani,Emporio Armani,parfum,men,100,,1837,2063,MXN,in_stock,2026-11-01 23:05:34,2026-08-27 01:50:53,33,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-bdab57ac45e0365e,Coppel,Giorgio Armani,Emporio Stronger With You Intensely,edp,men,100,,2355,2676,MXN,in_stock,2026-11-29 20:11:03,2026-07-12 03:31:48,38,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-6c7c71bbabd5bde0,Coppel,Giorgio Armani,Maison Margiela Replica On a Date,edt,men,100,,4679,5257,MXN,in_stock,2026-10-26 03:10:24,2026-08-27 01:29:52,37,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+NV-b2973dc4fc684233,Coppel,Hermes,Hiris,parfum,women,100,,2584,2903,MXN,in_stock,2026-11-29 20:27:09,2026-08-27 13:39:16,39,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-3a0d95c745b7aa8f,Coppel,Hugo Boss,Woman,edp,women,50,,3706,4309,MXN,in_stock,2026-10-26 23:02:21,2026-08-27 01:36:26,26,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+NV-6b089841a1a31c34,Coppel,Hybrid & Company,Bravo Hero,parfum,men,100,,611,727,MXN,in_stock,2026-10-29 03:27:08,2026-09-03 13:50:38,18,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+NV-7e5ab27e75c02693,Coppel,Jo Malone,Wild Bluebell,parfum,women,30,,3976,4518,MXN,in_stock,2026-09-01 13:22:49,2026-08-27 01:43:38,5,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+NV-73c47d59783ef3a0,Coppel,Juliette has a Gun,Anyway,edp,women,100,,2464,3041,MXN,in_stock,2026-11-12 12:40:29,2026-08-18 04:39:42,40,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-0c48d9cca75ee57b,Coppel,Kristel Saint Martin,Shine Like Diamonds,edp,women,100,,686,753,MXN,in_stock,2026-11-29 20:23:12,2026-09-13 17:12:06,25,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-2f9ce0e11744eb7b,Coppel,Lattafa,Ana Abiyedh I Am White Rouge,parfum,women,200,,363,422,MXN,in_stock,2026-10-29 13:09:19,2026-08-27 01:37:23,35,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+NV-af0ad87f48a46f63,Coppel,Liz Claiborne,Curve Crush,edt,women,100,,675,733,MXN,in_stock,2026-11-12 12:39:08,2026-08-27 01:47:57,38,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-3e494e76a5ac94d8,Coppel,Mercedes-Benz,Man Sign Your Attitude,edt,men,100,,1088,1236,MXN,in_stock,2026-11-29 21:00:16,2026-07-12 07:21:51,41,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-426ac1e50bdc4845,Coppel,Michel Germain,Jean Marc Paris Sexy Secret Noir,edt,men,50,,449,499,MXN,in_stock,2026-11-29 19:56:38,2026-08-27 01:57:44,40,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-30313cfe6a216fad,Coppel,Montale,Candy Rose Floral Afrutada Importada,edp,women,100,,1829,2054,MXN,in_stock,2026-11-12 12:38:00,2026-08-27 13:24:42,38,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-a3e8bbb337ab21fd,Coppel,Muhammad Ali,Round 3 Legend Collection,parfum,men,100,,1279,1406,MXN,in_stock,2026-11-12 12:38:29,2026-07-12 07:40:25,36,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-8e966b5bfa311d02,Coppel,Pino Silvestre,Amber Woods,parfum,men,75,,691,822,MXN,in_stock,2026-10-29 03:51:39,2026-08-15 18:06:20,38,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+NV-ad05bd126628052a,Coppel,Quorum,Antonio Puig Aqua,edt,men,100,,585,642,MXN,in_stock,2026-11-29 20:00:15,2026-07-12 02:32:50,42,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-d17b618ef3dd75d3,Coppel,Rasasi,Hawas Black,edp,men,100,,862,947,MXN,in_stock,2026-10-26 03:00:44,2026-08-15 18:01:25,34,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+NV-405f704662ee5bd0,Coppel,Swiss Arabian,Kashkha De Aceite Personal De Lujo,parfum,women,,,887,985,MXN,in_stock,2026-10-29 13:12:49,2026-08-27 01:39:17,36,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0
+NV-c9608b82a7fd2bf0,Coppel,Tiffany And Co.,Rose Gold,edp,women,75,,1886,2328,MXN,in_stock,2026-10-26 03:05:13,2026-08-25 13:23:11,28,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+NV-11e6ca77af073d69,Coppel,Trussardi,Behind The Curtain Plazza Verde Oscuro,edp,men,100,,2282,2593,MXN,in_stock,2026-11-12 12:47:01,2026-08-27 13:26:20,38,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-077ea67b3d75570e,Coppel,Versace,Eros Pour Femme,edp,women,100,,1353,1827,MXN,in_stock,2026-10-29 04:00:07,2026-10-14 20:08:02,6,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+NV-548b19ab6bcb703a,Coppel,Zara,Stitch Angel Frutal,parfum,,50,,1051,1281,MXN,in_stock,2026-09-21 23:48:36,2026-09-08 07:09:16,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+NV-b44bb952f46b0867,Elektra,A CENTER,Delilah de Larga Duración,edp,women,100,00757200075214,577,695,MXN,in_stock,2026-10-18 23:51:24,2026-10-09 03:45:53,8,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+NV-4c802498b124f2f2,Elektra,ADIDAS,Fruity Rhythm corporal natural,parfum,unisex,75,00885435739516,527,634,MXN,in_stock,2026-08-30 17:25:38,2026-08-25 02:58:38,5,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+NV-4656d9d7bcbdb132,Elektra,AL HARAMAIN,Palm Dubai,extrait,unisex,100,06291106814989,1438,2054,MXN,in_stock,2026-09-10 12:37:52,2026-08-10 19:53:17,20,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0
+NV-74734df568740b68,Elektra,AROMA,CONCEPTS Dubai Choco Delight,edp,unisex,100,05061066212009,709,833,MXN,in_stock,2026-10-05 16:43:35,2026-09-22 15:12:44,11,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+NV-db2dcafc8e9b1529,Elektra,BLACKSTONE,Collection,edt,unisex,100,00605923630336,968,1125,MXN,in_stock,2026-07-28 02:17:34,2026-07-11 22:17:19,5,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+NV-efbce0377dd1604b,Elektra,CALVIN KLEIN,Eternity,edp,women,100,10000000037188,972,972,MXN,in_stock,2026-11-29 22:57:06,2026-09-24 16:18:33,31,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-1c1be182526a9b46,Elektra,DEMETER,First Love Pick me Up,parfum,unisex,120,00648389771380,1048,1151,MXN,in_stock,2026-10-28 02:50:53,2026-10-11 20:54:19,13,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+NV-d85177cc367bbdcf,Elektra,DOLCE & GABBANA,Dolce Gabbana The One,parfum,women,75,03423473021001,2318,2550,MXN,in_stock,2026-11-23 20:40:09,2026-11-20 20:31:02,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-047462c554952598,Elektra,DOLCE & GABBANA,Light Blue Homme,edt,men,100,08057971188116,1550,2329,MXN,in_stock,2026-11-12 16:03:14,2026-10-12 22:18:23,26,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
+NV-265970f2b2abcbdc,Elektra,DOLCE AND GABBANA,Dolce Gabbana,edt,men,200,03423473020752,1988,2840,MXN,in_stock,2026-09-21 21:48:56,2026-08-10 19:53:45,26,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+NV-c769db42c51a8f94,Elektra,FRAGRANCE WORLD,STORY Frutal Floral,edp,unisex,100,00791126270940,1101,1295,MXN,in_stock,2026-09-23 23:15:40,2026-08-25 02:58:38,25,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+NV-cfb4128da6a3ea25,Elektra,GUERLAIN,Shalimar,edt,women,50,00841465819017,3962,3962,MXN,in_stock,2026-10-31 20:31:40,2026-10-31 20:31:40,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-a24f74433bc224c8,Elektra,HERMES,Terre d,edt,men,50,00078657401051,1396,1586,MXN,in_stock,2026-10-31 20:32:59,2026-10-21 01:36:55,10,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-2c2f9d60a9344407,Elektra,HOUSE OF DREAMS,Sweet Dreams Of Dubai Mandarin,parfum,unisex,100,05425039224978,1335,1517,MXN,in_stock,2026-10-31 20:33:10,2026-10-18 22:12:05,11,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-605b7d3798d5ab49,Elektra,JEAN PAUL GAULTIER,Scandal Le,edp,men,100,08435415021616,1542,2409,MXN,in_stock,2026-11-14 03:38:13,2026-07-14 06:02:23,50,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-321fd3b5cadac23c,Elektra,LA RIVE,Secret Dream,edp,unisex,90,05901832068631,1507,1638,MXN,in_stock,2026-11-29 22:58:10,2026-11-24 22:42:26,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-40da4641fdabd3dc,Elektra,LE BONHEUR,Black Cavalier Surge,parfum,men,100,06288002811044,1787,2054,MXN,in_stock,2026-10-31 20:32:29,2026-10-23 01:37:48,8,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-8c059afb359379fc,Elektra,LE MONDE GOURMAND,Gourmand Citron Glacé Gourmand,edp,women,30,00087327005390,1144,1144,MXN,in_stock,2026-11-19 20:19:46,2026-11-16 16:44:05,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-50c2f18bf0186b8f,Elektra,LOLITA LEMPICKA,Le,edp,women,100,00746480230727,3876,4726,MXN,in_stock,2026-11-04 03:31:10,2026-11-04 03:31:10,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-e0ee00e8ce06d7de,Elektra,MARVEL,X MEN WOLVERINE M,edt,men,100,00663350095616,359,359,MXN,in_stock,2026-11-16 16:45:10,2026-11-14 03:39:34,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-86ee4ac30817f0ce,Elektra,MERCEDES BENZ,Mercedes Benz Man gel de ducha AS,edt,men,100,03595471065346,1111,1307,MXN,in_stock,2026-10-23 01:37:38,2026-10-22 02:06:45,2,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+NV-679d86546ffaa0de,Elektra,NABIAN-K,Aceite de Nabila K Lavanda Roll‑On sin Alcohol,parfum,women,10,00040232298936,927,1029,MXN,in_stock,2026-10-26 04:06:42,2026-10-09 20:08:35,14,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+NV-f80f6988ee41ca3d,Elektra,NEMAT INTERNATIONAL,almizcle egipcio RollOn,parfum,unisex,10,00008740000151,693,769,MXN,in_stock,2026-11-29 22:59:13,2026-11-18 03:18:20,8,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-6be5f6051b57bc2a,Elektra,PARIS HILTON,Gold Rush 4 Pzs,edp,unisex,100,00608940586976,672,1173,MXN,in_stock,2026-11-29 22:56:33,2026-07-11 22:16:27,78,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
+NV-cea5e2394a2245a1,Elektra,REVLON,Charlie Blue W,edt,women,100,05000386004628,279,279,MXN,in_stock,2026-11-19 20:19:08,2026-11-18 03:18:39,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
+NV-7d4d44e817f36b70,Elektra,SALVADOR DALI,Salvador Dalí La Belle et l'Ocelot,parfum,women,100,03331438610033,1668,2009,MXN,in_stock,2026-09-28 19:31:03,2026-09-03 13:27:22,20,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+NV-3490794fdce87df9,Elektra,TOMMY HILL,Tommy Bahama Seascape,edp,women,100,00603531001999,682,792,MXN,in_stock,2026-11-02 23:32:33,2026-11-02 23:32:33,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-e5d29d267ef03958,Elektra,VERSACE,Man,edt,unisex,100,08011003854493,2271,2735,MXN,in_stock,2026-11-12 16:06:18,2026-11-01 22:40:31,4,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-bf66858159d844fd,Elektra,VICTORIA S SECRET,Scandalous de Victoria Secret,edp,unisex,,00667536351336,2253,2714,MXN,in_stock,2026-11-12 16:05:29,2026-11-08 02:06:48,4,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+NV-8987ef6f82b3c637,Elektra,YVES SAINT LAURENT,YSL OPIUM BLACK RED,edp,women,90,03614274076202,1969,2699,MXN,in_stock,2026-11-18 03:18:06,2026-09-24 16:18:21,27,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
+NV-0da7f4f08799451c,Elektra,ZENIA,Soda Pop,edp,unisex,100,00810155940881,1355,1652,MXN,in_stock,2026-10-31 20:33:04,2026-10-24 00:21:09,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-2c725d3d3c53141e,Farmacias Guadalajara,BIOSCENTS,Corporal Hot Wheels,,,80,,55,,MXN,in_stock,2026-11-01 00:55:45,2026-07-11 23:43:48,69,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-7635f3fbc2a6f321,Farmacias Guadalajara,BIOSCENTS,Corporal Monster High,,,80,,55,,MXN,in_stock,2026-11-29 00:24:15,2026-11-02 23:39:09,14,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-aad9d977834687d4,Farmacias Guadalajara,BIOSCENTS,Diaria Men Society Stronger Bronze Body,eau_fraiche,men,200,,85,,MXN,in_stock,2026-11-12 16:19:33,2026-07-11 23:43:48,27,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-6c09ebb3e862150f,Farmacias Guadalajara,BIOSCENTS,Men Society Crack Daily Corporal Gel para Afeitar,,men,,,139,,MXN,in_stock,2026-07-18 08:58:53,2026-07-11 23:43:48,5,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0
+NV-4dfd20f06dca458c,Farmacias Guadalajara,BIOSCENTS,Pack Made With Love Abraza el Amor Brisa Corporal Bálsamo Labial Frutos Rojos,,,145,,120,,MXN,in_stock,2026-07-18 08:58:53,2026-07-11 23:43:48,5,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+NV-b4560fc7b80404fe,Farmacias Guadalajara,BOD MAN,Corporal Blue Surf,,,236,,95.5,,MXN,in_stock,2026-10-19 02:37:55,2026-07-11 23:43:48,6,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+NV-e447161cdd618ab2,Farmacias Guadalajara,BODY & BEAUTY,Corporal Japanese Cherry Blossom,,,150,,52.5,,MXN,out_of_stock,2026-10-19 02:37:57,2026-07-11 23:43:48,6,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+NV-12d1f5b2ae72df00,Farmacias Guadalajara,BODY & BEAUTY,Corporal Vanilla Shimmer,,,150,,52.5,,MXN,in_stock,2026-10-19 02:37:59,2026-07-11 23:43:48,6,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+NV-56c70c8b214d57b2,Farmacias Guadalajara,BODY FANTASIES,Corporal Vanilla,,,236,,91,,MXN,in_stock,2026-10-19 02:38:03,2026-07-11 23:43:48,6,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+NV-b480e17f27d87caf,Farmacias Guadalajara,CUTE SIZE,Corporal Edición Marvel Avengers,,,60,,54.5,,MXN,in_stock,2026-10-19 02:38:05,2026-07-11 23:43:48,6,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+NV-7cd0631664dc09fe,Farmacias Guadalajara,CUTESIZE,Pack Disney Princess Aguas,parfum,,,,193.5,215.3,MXN,in_stock,2026-07-18 08:58:53,2026-07-11 23:43:48,5,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0
+NV-b0944df338fe7f02,Farmacias Guadalajara,DAISE,Bruma Corporal Perfumada Hello Frambuesa y Menta,,,100,,149,,MXN,in_stock,2026-11-30 01:15:20,2026-07-11 23:43:48,87,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-ed0dc5d014a4eb2b,Farmacias Guadalajara,DAISE,Bruma Corporal Perfumada Peachy Mora y Mandarina,,,100,,74.5,,MXN,in_stock,2026-11-30 01:15:22,2026-07-11 23:43:48,87,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-f8e592b15fa3a64c,Farmacias Guadalajara,GRISI,Body Men Imparable Aroma Masculino,eau_fraiche,men,240,,97,,MXN,in_stock,2026-11-30 01:15:18,2026-07-11 23:43:48,87,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-10d30d1c7f949688,Farmacias Guadalajara,LOVE JOY,Corporal Vanilla Babe Notas de Vainilla Lirios y Cereza,,,80,,49,,MXN,in_stock,2026-11-30 01:15:40,2026-07-11 23:43:48,84,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+NV-a52b56bb023014a4,Farmacias Guadalajara,MAJA,Corporal Aroma Clásico,,,240,,88.5,,MXN,in_stock,2026-11-30 01:15:42,2026-07-11 23:43:48,74,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-a9a4fb154782f3c4,Farmacias Guadalajara,POP LIFE,Berry Clementine,eau_fraiche,,252,,59.5,,MXN,in_stock,2026-11-30 01:15:14,2026-07-11 23:43:48,87,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-90c5cc2da65ba4af,Farmacias Guadalajara,POP LIFE,Bubbly Champagne con Glitter,eau_fraiche,,252,,59.5,,MXN,in_stock,2026-11-30 01:15:16,2026-07-11 23:43:48,87,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-9e4a76a5631294f5,Farmacias Guadalajara,POP LIFE,Cuidado Personal Disney Stitch,,,,,193.5,215.3,MXN,in_stock,2026-07-18 08:58:56,2026-07-11 23:43:52,3,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0
+NV-c2b7ab5b73ae0fe0,Farmacias Guadalajara,POP LIFE,Pack Disney Stitch Corporal Crema para Manos,,,,,103,,MXN,in_stock,2026-07-18 08:58:56,2026-07-11 23:43:52,3,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0
+NV-d82937db306a49a4,Farmacias Guadalajara,SANBORNS,Flor de Naranja Clásica,edc,,115,,126.5,,MXN,in_stock,2026-11-30 01:15:12,2026-07-11 23:43:48,87,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-50bc9cfe7f634dbe,Farmacias Guadalajara,SENSA ZEN,Corporal Dreams Pink Paradise,,,60,,34,,MXN,in_stock,2026-07-18 08:58:53,2026-07-11 23:43:48,5,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0
+NV-ad7d785456ed3f9f,Farmacias Guadalajara,SENSA ZEN,Corporal Dreams Pink Paradise,,,70,,40,,MXN,in_stock,2026-10-19 02:38:17,2026-07-11 23:43:48,6,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0
+NV-a8e5758709a093e9,Farmacias Guadalajara,SENSA ZEN,Corporal Dreams Sweet Berries,,,60,,34,,MXN,in_stock,2026-07-18 08:58:53,2026-07-11 23:43:48,5,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0
+NV-7e701cd500ff9152,Farmacias Guadalajara,SENSA ZEN,Corporal Dreams Sweet Berries,,,70,,40,,MXN,in_stock,2026-10-19 02:38:21,2026-07-11 23:43:48,6,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0
+NV-2a119cbbc4aa2020,Farmacias Guadalajara,SENSA ZEN,Corporal Dreams Sweet Berries,,,250,,85,,MXN,in_stock,2026-10-19 02:38:19,2026-07-11 23:43:48,6,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+NV-1e49b657c1c8a341,Farmacias Guadalajara,SIETE MACHOS,Corporal,,,110,,87.5,,MXN,in_stock,2026-07-18 08:58:53,2026-07-11 23:43:48,5,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+NV-f512a65be897ab3d,Farmacias Guadalajara,SIETE MACHOS,Corporal,,,750,,249.5,,MXN,in_stock,2026-07-18 08:58:53,2026-07-11 23:43:48,5,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+NV-c2f9f2d445a79974,Farmacias Guadalajara,YUYA,Amor Mucho Amor y Bahía,,,,,290,,MXN,in_stock,2026-07-18 08:58:56,2026-07-11 23:43:52,3,0,1,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0
+NV-9738cb16395d3cc2,Farmacias Guadalajara,,Corporal Sensa Zen Dreams Desire,,,70,,40,,MXN,in_stock,2026-10-19 02:38:13,2026-07-11 23:43:48,6,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,1,1,0,0
+NV-78c6aff6e968f1bb,Liverpool,ARMAF,Nomad The Wanderer,edp,men,100,,1395,1512,MXN,in_stock,2026-10-05 19:38:43,2026-09-12 03:52:17,15,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+NV-d5712992a4d4720c,Liverpool,AZZARO,,edp,men,,,2799,3999,MXN,in_stock,2026-10-05 19:38:07,2026-08-08 20:21:29,36,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0
+NV-31e36b202995c993,Liverpool,BATH & BODY WORKS,Legend,parfum,men,,,602.4,999,MXN,in_stock,2026-09-05 13:43:38,2026-07-19 08:39:56,23,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0
+NV-4b98da1121e93b31,Liverpool,BDK PARFUMS,,edp,unisex,100,,7800,8500,MXN,in_stock,2026-10-05 19:39:09,2026-07-19 08:45:38,42,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+NV-d4b650256b4e1faa,Liverpool,BURBERRY,,edp,women,,,3290,3500,MXN,in_stock,2026-09-24 19:20:54,2026-09-08 14:25:35,10,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0
+NV-5054e37bf44f60c7,Liverpool,CAROLINA HERRERA,Lucky Herreraarms Collection Fearless and Fabulous,edp,women,100,,4200,4200,MXN,in_stock,2026-10-05 19:27:15,2026-07-19 08:37:07,42,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+NV-2f289105d891f91e,Liverpool,CAROLINA HERRERA,Lucky Herreraarms Me First,edp,women,100,,4200,4200,MXN,in_stock,2026-10-05 19:26:49,2026-07-19 08:36:16,42,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+NV-128bb80fd9dce5f1,Liverpool,CARTIER,Declaration,edt,men,100,,2900,2900,MXN,in_stock,2026-10-05 19:40:41,2026-07-19 08:42:35,42,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+NV-b1dc72f7341405f8,Liverpool,CHANEL,DEAUVILLE,edt,women,125,,3450,3450,MXN,in_stock,2026-10-05 19:45:12,2026-07-19 08:40:47,43,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+NV-39a32a492694cb41,Liverpool,DUMONT PARIS,Nitro,edp,men,100,,916,1190.8,MXN,in_stock,2026-10-05 19:40:19,2026-07-19 08:41:15,43,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+NV-a7b882bae51cedec,Liverpool,FERRIONI,TERRIER,edp,women,,,2000,2000,MXN,in_stock,2026-10-05 19:44:52,2026-09-03 13:51:30,23,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0
+NV-4c1a193f04c39736,Liverpool,FLAVIA,Noir,edp,men,,,1390,1500,MXN,in_stock,2026-10-05 19:38:47,2026-07-19 08:41:35,42,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0
+NV-33ad073311f1182c,Liverpool,GIORGIO ARMANI,Refill de Si,edp,,100,,3200,3200,MXN,in_stock,2026-10-05 19:27:32,2026-07-19 08:38:50,43,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+NV-bb26eed86afc9e08,Liverpool,GIVENCHY,Irresistible Very Floral,edp,women,30,,2370,2370,MXN,in_stock,2026-08-18 04:49:53,2026-07-19 08:38:19,11,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+NV-dee24dfdd5fd3dc4,Liverpool,GUCCI,Flora Gorgeous Gardenia,edp,women,,,4390,4390,MXN,in_stock,2026-10-05 19:42:12,2026-07-19 08:42:19,43,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0
+NV-f8addf4b12cd92d9,Liverpool,J VARVATOS,Vintage,edt,men,,,1490,2000,MXN,in_stock,2026-10-05 19:40:38,2026-07-19 08:40:08,42,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0
+NV-7ba2be6006a484a1,Liverpool,JOVOY,Private Label,edp,unisex,,,4800,4800,MXN,in_stock,2026-10-05 19:45:18,2026-07-19 08:36:46,43,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0
+NV-e12cf1d314e9c69f,Liverpool,L'OCCITANE,Crema facial Cap Cedrat,,,75,03253581679692,785,785,MXN,in_stock,2026-10-05 19:31:19,2026-07-19 08:53:38,35,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+NV-9d99b823d8f4d468,Liverpool,LANCOME,La Vie Est Belle Elixir,edp,women,,,3100,3100,MXN,in_stock,2026-10-05 19:43:23,2026-07-19 08:36:08,42,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0
+NV-41b94f021190d0e0,Liverpool,LATTAFA,King Of Arabia,edp,men,,,1510,1700,MXN,in_stock,2026-10-05 19:40:17,2026-07-19 08:40:33,42,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0
+NV-2ac990deb9ccc5d5,Liverpool,LATTAFA,Yara Moi,edp,women,,,1590,2000,MXN,in_stock,2026-10-05 19:44:38,2026-07-19 08:38:32,41,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0
+NV-c39278d35a3d952f,Liverpool,LATTAFA,,eau_fraiche,women,,,238.17,357,MXN,in_stock,2026-10-05 19:29:18,2026-08-27 01:37:18,26,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0
+NV-4123bf5b9f79807e,Liverpool,LOCCITANE,Cap Cedrat,edt,men,75,,1690,1690,MXN,in_stock,2026-09-22 22:40:20,2026-08-25 03:18:00,23,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+NV-f3abcca4c565b2bd,Liverpool,LORENZO PAZZAGLIA,Extracto,extrait,unisex,,,5590,6900,MXN,in_stock,2026-10-05 19:40:56,2026-09-09 14:12:02,17,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0
+NV-d5ab1d2c33b7cadb,Liverpool,MAISON MARGIELA,,edt,unisex,,,6250,7500,MXN,in_stock,2026-10-05 19:37:42,2026-09-10 16:15:42,16,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0
+NV-31d7b1e6f09bb953,Liverpool,MARC JACOBS,,edt,unisex,,,3150,3150,MXN,in_stock,2026-09-05 14:03:40,2026-07-19 08:42:35,23,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0
+NV-6c191cd622d8bc6c,Liverpool,MUSH MUSH,Fahd,edp,unisex,100,,720,1100,MXN,in_stock,2026-10-05 19:45:26,2026-07-19 08:59:15,42,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+NV-12a5519dd69425a5,Liverpool,NARCISO RODRIGUEZ,,edt,women,100,03423470890020,3190,3190,MXN,in_stock,2026-10-05 19:38:56,2026-07-19 08:35:36,42,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+NV-f1226666c9ef9bba,Liverpool,NATURAL SCENTS,Attitude,parfum,women,,,499,499,MXN,in_stock,2026-10-10 23:46:35,2026-07-19 08:43:09,44,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0
+NV-157cd1103ae7c469,Liverpool,PACIFICA,,eau_fraiche,women,,,469,469,MXN,in_stock,2026-10-05 19:44:02,2026-07-19 08:52:32,40,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0
+NV-81fae1978fd95baa,Liverpool,TOM FORD,,edp,unisex,,,3300,3300,MXN,in_stock,2026-10-05 19:44:35,2026-09-27 06:39:34,7,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0
+NV-58e276c0b9fed6a4,Liverpool,TOUS,Oh The Origin,edt,women,,08436550507003,1850,1850,MXN,in_stock,2026-10-05 19:40:31,2026-07-19 08:41:11,43,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0
+NV-15ae9202cb2deb67,El Palacio de Hierro,Acqua Di Parma,2 Velas Chapeau Piccola Luce di,parfum,,,,6590,,MXN,in_stock,2026-11-27 06:18:46,2026-07-23 08:12:10,63,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+NV-d8b230d5e105e0da,El Palacio de Hierro,Acqua Di Parma,Crema de manos Magnolia Infinita Crema Pregiata Per Il Corpo,,unisex,30,,1000,,MXN,in_stock,2026-11-27 06:20:08,2026-10-02 01:29:25,28,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-6a83c659a177663d,El Palacio de Hierro,Balmain,Blanc Galaxie,edp,unisex,50,,3800,,MXN,in_stock,2026-11-27 06:17:36,2026-10-16 04:09:33,18,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-7dca5b2f6e67c3a7,El Palacio de Hierro,Burberry,Prorsum Collection Kensington Trench,edp,unisex,100,,7600,,MXN,in_stock,2026-11-27 06:16:35,2026-11-21 02:35:40,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-1edecb24cdd8596a,El Palacio de Hierro,Calvin Klein,Euphoria Bold Elixir,edp,women,100,,3500,,MXN,in_stock,2026-11-27 06:16:47,2026-07-23 20:23:24,64,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-5545c52c5b1c8b2f,El Palacio de Hierro,Calvin Klein,My Euphoria,edp,women,100,36163044782464,2850,,MXN,in_stock,2026-10-08 01:24:51,2026-07-23 08:09:05,41,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+NV-a55411e6def9c3e0,El Palacio de Hierro,Carolina Herrera,Good Girl,edp,women,100,,3985,,MXN,in_stock,2026-11-27 06:16:13,2026-07-13 03:43:38,68,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-d39bfcfb3a316583,El Palacio de Hierro,CHANEL,L'EXCLUSIF,extrait,men,60,,4490,,MXN,in_stock,2026-11-27 06:17:24,2026-07-13 04:55:11,64,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-b083c2fb5c8b2cca,El Palacio de Hierro,CHANEL,LECHE HIDRATANTE,,women,400,,2150,,MXN,in_stock,2026-11-27 06:16:43,2026-07-23 08:09:01,63,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-ec0437b090e97bb0,El Palacio de Hierro,CHANEL,,edp,women,100,,3950,,MXN,in_stock,2026-11-27 06:16:29,2026-07-23 08:09:27,60,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-ae3e0bc4532994bd,El Palacio de Hierro,Charlotte Tilbury,Magic Serum Crystal Elixir,elixir,unisex,30,,1900,,MXN,in_stock,2026-11-27 06:19:38,2026-07-23 08:10:16,65,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-13ef2ff97a54d4dd,El Palacio de Hierro,Chloé,Lumineuse,edp,women,100,,3700,,MXN,in_stock,2026-11-27 06:16:45,2026-07-23 08:09:09,63,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-f18660522a457536,El Palacio de Hierro,Coach,Love,edp,women,90,,2650,,MXN,in_stock,2026-11-27 06:16:41,2026-07-23 08:09:01,64,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-46606b9ad3ba5856,El Palacio de Hierro,Creed,Himalaya,edp,men,100,,9700,,MXN,in_stock,2026-11-27 06:17:25,2026-07-23 08:10:36,64,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-365ade9008ac9c57,El Palacio de Hierro,Dior,Homme,edt,men,200,,4580,,MXN,in_stock,2026-11-27 06:18:46,2026-07-23 08:09:01,65,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-77ca3fbae60b65d0,El Palacio de Hierro,Ferragamo,Signorina Romántica,edp,women,100,,3000,,MXN,in_stock,2026-11-27 06:16:06,2026-07-13 04:58:16,65,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-996d2d9f08438b6e,El Palacio de Hierro,Gucci,Guilty Pour Femme,edp,women,90,36142277581624,3950,,MXN,in_stock,2026-10-17 01:33:46,2026-07-23 08:09:23,49,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+NV-225d8a48da9033ab,El Palacio de Hierro,Guerlain,L’Art & La Matière Oud Khôl,edp,unisex,200,,13650,,MXN,in_stock,2026-11-27 06:18:18,2026-07-23 20:25:30,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-ed17aa5227c07b6e,El Palacio de Hierro,Hermès,Jabón Perfumado Barénia,edp,women,,,1030,,MXN,in_stock,2026-11-27 06:17:04,2026-07-23 20:25:22,65,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+NV-cb4104c4203c1f55,El Palacio de Hierro,Kilian Paris,Refill Vodka On The Rocks,edp,unisex,100,,7600,,MXN,in_stock,2026-11-27 06:18:24,2026-07-23 08:12:04,64,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-0bc2d5aaa00ca3ed,El Palacio de Hierro,Loewe,Vela Orégano S,parfum,,,,2320,,MXN,in_stock,2026-11-27 06:18:38,2026-07-23 08:09:19,65,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+NV-79135a277fc5cbba,El Palacio de Hierro,Marc Jacobs,Daisy Eau So Intense,edp,women,100,,3750,,MXN,in_stock,2026-11-27 06:16:49,2026-07-23 08:09:14,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-fc66946f6d51f3e7,El Palacio de Hierro,MATIERE PREMIERE,Crystal Saffron,extrait,unisex,100,,9200,,MXN,in_stock,2026-11-27 06:18:42,2026-07-23 08:12:32,65,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-ae27dd3c466e45cb,El Palacio de Hierro,Montale,Pure Gold,edp,women,100,,2900,,MXN,in_stock,2026-11-27 06:16:56,2026-07-23 08:09:45,65,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-d3e6945c3c3b418d,El Palacio de Hierro,Narciso Rodriguez,Bleu Noir,edp,men,100,,3070,,MXN,in_stock,2026-11-27 06:17:13,2026-07-23 20:23:16,58,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-c28b70b81abd6501,El Palacio de Hierro,Penhaligon's,Recargable de Naranja,parfum,,5,,1300,,MXN,in_stock,2026-11-27 06:18:40,2026-07-23 08:11:30,62,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-c05be1369c005b06,El Palacio de Hierro,Rabanne,1 Million,edt,men,30,,1370,,MXN,in_stock,2026-11-27 06:17:15,2026-07-23 20:25:06,64,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-4e10276010e5967b,El Palacio de Hierro,Roja Parfums,ROJ ELIXIR POUR FEMME,edp,women,50,,12000,,MXN,in_stock,2026-11-11 00:57:58,2026-07-23 08:11:24,60,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-54383ab26e2939cc,El Palacio de Hierro,SOLFERINO,Un Baiser Place Vendôme 08,edp,unisex,125,,6000,,MXN,in_stock,2026-11-27 06:17:40,2026-07-23 20:25:38,58,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-843e7029dd9121fa,El Palacio de Hierro,Tom Ford,Grey Vetiver,parfum,men,50,,4100,,MXN,in_stock,2026-11-27 06:17:52,2026-07-23 08:09:33,65,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-50ee0cd8999bf176,El Palacio de Hierro,Valentino,Amour Sans Detour,parfum,unisex,30,,4090,,MXN,in_stock,2026-11-27 06:16:32,2026-11-25 06:32:06,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-11c788bb5134f82c,El Palacio de Hierro,Yves Saint Laurent,Black Opium,,women,,,3830,,MXN,in_stock,2026-11-27 06:15:55,2026-10-18 00:58:22,16,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+NV-57cd7403f6508d90,Perfumes Club México,18.21 Man Made,SPIRITS ABSOLUTE MAHOGANY,parfum,unisex,,,1904.3,,MXN,in_stock,2026-12-03 07:50:00,2026-07-19 09:33:22,66,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+NV-98367072a35da200,Perfumes Club México,18.21 Man Made,SPIRITS SPRITZER NOBLE OUD,,unisex,,,556.31,,MXN,in_stock,2026-12-03 07:50:09,2026-07-19 09:33:22,66,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+NV-c674801447ecc571,Perfumes Club México,Aqc Fragrances,GLOW TOUCH DELICIOUS TEMPTATION bruma corporal,,unisex,,,76.39,83.69,MXN,out_of_stock,2026-12-03 07:50:09,2026-07-19 09:33:22,66,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+NV-e8337fc284139063,Perfumes Club México,Aqc Fragrances,GLOW TOUCH FRUITY DESIRE bruma corporal,,unisex,,,76.39,83.69,MXN,out_of_stock,2026-12-03 07:50:00,2026-07-19 09:33:22,66,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+NV-84aacef0bf7180e5,Perfumes Club México,Aqc Fragrances,GLOW TOUCH PINK shimmer bruma corporal,,unisex,,08436609397685,71.01,82.13,MXN,out_of_stock,2026-10-18 00:56:18,2026-07-11 20:29:31,51,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0
+NV-8ed71145d8bd7b2a,Perfumes Club México,Aqc Fragrances,GLOW TOUCH PURPLE shimmer bruma corporal,,unisex,,08436609397678,71.01,82.13,MXN,out_of_stock,2026-10-18 00:56:18,2026-07-11 20:29:31,51,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0
+NV-aab83f60314b83ad,Perfumes Club México,Cartoon,SUPERZINGS LOTE,,,,,316.57,409.67,MXN,in_stock,2026-11-06 18:29:10,2026-07-19 09:36:24,60,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+NV-17184d8d08f7a8ae,Perfumes Club México,Chanel,GABRIELLE hair mist,parfum,women,,,1368.1,1483.06,MXN,out_of_stock,2026-12-03 07:50:00,2026-07-19 09:33:22,66,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+NV-d773d2d6444942df,Perfumes Club México,Chanson D’Eau,COCONUT bruma corporal,,women,,,100.14,104.88,MXN,in_stock,2026-12-03 07:50:00,2026-07-19 09:33:22,66,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+NV-47ada0773544a5d4,Perfumes Club México,Clarins,EAU EXTRAORDINAIRE,,unisex,,03666057026164,978.55,1330.57,MXN,in_stock,2026-10-18 00:56:18,2026-08-01 04:35:07,45,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0
+NV-eae42bf8eee6d23f,Perfumes Club México,Dior,EAU SAUVAGE baume après rasage,,men,,,1105.19,1290.33,MXN,out_of_stock,2026-11-27 05:59:16,2026-07-23 20:30:38,59,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+NV-2ffec7f434d5c315,Perfumes Club México,Dior,EAU SAUVAGE baume après rasage,,men,,03348900911093,1027.78,1244.82,MXN,in_stock,2026-10-16 04:10:02,2026-07-11 20:38:50,47,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0
+NV-73e4f3c96340eb14,Perfumes Club México,Dolce & Gabbana,DOLCE alcohol free gel,parfum,women,,08054754406535,906.45,,MXN,in_stock,2026-10-18 00:56:18,2026-08-15 04:48:45,42,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0
+NV-0c1df3a1eb20822b,Perfumes Club México,Dolce & Gabbana,LIGHT BLUE alcohol free gel,edt,women,,,784.61,,MXN,in_stock,2026-12-03 07:50:00,2026-07-19 09:33:22,66,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+NV-a4422c392d4b586c,Perfumes Club México,Issey Miyake,L’EAU D’ISSEY EAU ESSENTIELLE,parfum,women,,03423222134785,1581.82,,MXN,in_stock,2026-07-11 20:29:31,2026-07-11 20:29:31,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0
+NV-0b7992099527a10c,Perfumes Club México,Juicy Couture,JUST MOI,parfum,women,,,1309.69,1927.97,MXN,in_stock,2026-12-03 07:50:00,2026-07-19 09:33:22,66,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+NV-8610da0c4d95fe8c,Perfumes Club México,Magic Studio,LITTLE UNICORN corporal,parfum,,,08436591926320,71.01,82.75,MXN,in_stock,2026-10-18 00:59:28,2026-07-11 20:34:02,51,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0
+NV-f09cff34761eb551,Perfumes Club México,Magic Studio,LITTLE UNICORN corporal,parfum,,,,77.57,85.6,MXN,in_stock,2026-11-27 05:56:06,2026-07-19 09:36:24,65,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+NV-e53a39a40e3f03d2,Perfumes Club México,Martinelia,GALAXY DREAMS bruma corporal,,,,,77.57,85.6,MXN,in_stock,2026-11-27 05:56:06,2026-07-19 09:36:24,65,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+NV-9d63e760023c7114,Perfumes Club México,Nyx Professional Make Up,HAIR AND BODY juicy boo,parfum,unisex,,,326.73,,MXN,in_stock,2026-12-03 07:50:00,2026-07-19 09:33:22,66,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+NV-d6219671871cec8f,Perfumes Club México,Roger & Gallet,JASMIN LOLLIPOP,parfum,women,,,359.03,421.62,MXN,in_stock,2026-12-03 07:50:00,2026-07-19 09:33:22,66,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+NV-23d24f0f10214949,Perfumes Club México,Roger & Gallet,MANDARINE DOUDOU,parfum,women,,03701436939335,333.79,413.73,MXN,in_stock,2026-10-18 00:56:18,2026-07-11 20:29:31,51,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0
+NV-acdbe18e35bef120,Perfumes Club México,Roger & Gallet,ROSE agua perfumada bienestar,parfum,women,,03701436907952,514.61,413.73,MXN,in_stock,2026-10-18 00:56:18,2026-07-11 20:29:31,51,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,1,0,0
+NV-ca639c1ddec9efc8,Perfumes Club México,Sol De Janeiro,CHEIROSA 62 mist,parfum,unisex,,00810912032576,520.38,623.71,MXN,in_stock,2026-10-18 00:56:18,2026-07-11 20:29:31,51,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0
+NV-166f34e91cf48120,Perfumes Club México,Sol De Janeiro,CHEIROSA 87 mist,parfum,unisex,,,542.4,635.6,MXN,in_stock,2026-12-03 07:50:00,2026-07-19 09:33:22,66,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+NV-651aba845e9011b7,Perfumes Club México,Swiss Arabian,CASABLANCA hair mist,parfum,unisex,,,675.99,732.44,MXN,out_of_stock,2026-11-11 00:37:35,2026-07-19 09:33:22,61,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+NV-ab13ba250b08bfdf,Perfumes Club México,The Body Shop,STRAWBERRY bruma corporal,,women,,,294.85,,MXN,out_of_stock,2026-12-03 07:50:00,2026-07-19 09:33:22,66,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+NV-4102fe76401cae2b,Perfumes Club México,Tom Ford,EAU DE GREY VETIVER,edt,unisex,,00888066181570,2707.71,,MXN,in_stock,2026-10-18 00:56:18,2026-07-11 20:29:31,51,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0
+NV-3108525071ad69c6,Perfumes Club México,Travalo,CLASSIC HD titanium,parfum,unisex,,04897028693934,222.8,249.49,MXN,in_stock,2026-10-18 00:56:18,2026-07-11 20:29:31,51,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0
+NV-92e8fee25ed6241e,Perfumes Club México,Uriage,1ERA,,,,03661434008764,130.09,,MXN,in_stock,2026-10-18 00:59:28,2026-07-11 20:34:02,51,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0
+NV-698846d99f018630,Sam's Club México,Abercrombie & Fitch,Authentic,edt,men,100,,559.33,745.75,MXN,in_stock,2026-11-27 08:36:19,2026-08-15 05:13:43,45,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+NV-b27089a9be928170,Sam's Club México,Adidas,Victory League,edt,men,100,,216.52,254.72,MXN,in_stock,2026-11-27 08:36:30,2026-08-15 05:16:05,39,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+NV-a400d196d0ac4053,Sam's Club México,Adolfo Domínguez,Bambú,edp,men,120,,868.68,1021.73,MXN,in_stock,2026-11-27 08:44:33,2026-11-21 05:08:39,2,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+NV-0bf7652b33e5abb4,Sam's Club México,Antonio Banderas,The Secret,edt,men,100,,387.67,704.85,MXN,in_stock,2026-11-27 08:37:41,2026-08-15 05:14:02,44,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+NV-5d244b6fb6a3ee70,Sam's Club México,Ariana Grande,God is a Woman,edp,women,100,,1124.27,,MXN,in_stock,2026-11-21 05:03:25,2026-08-12 02:33:03,45,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+NV-c8a3f0169a9e7390,Sam's Club México,Calvin Klein,CK Everyone,edp,women,100,,817.37,,MXN,in_stock,2026-11-27 08:36:09,2026-08-18 05:27:15,40,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+NV-fd35850f80584c33,Sam's Club México,Carolina Herrera,212 NYC,edt,women,100,,1607.8,1942.66,MXN,in_stock,2026-11-27 08:35:58,2026-08-15 05:16:29,46,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+NV-770d6e29ed6ee969,Sam's Club México,Christian Dior,Jadore,edp,women,150,,3303.42,3886.37,MXN,in_stock,2026-11-27 08:38:15,2026-08-15 05:13:39,43,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+NV-c2d7c25fb1e7bad8,Sam's Club México,Cuba,Jungle,edp,women,100,,228.44,326.33,MXN,in_stock,2026-11-27 08:41:06,2026-08-15 05:14:36,46,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+NV-53d4f09e56de5cca,Sam's Club México,Dior,Homme,edc,men,125,,2454.17,,MXN,in_stock,2026-11-27 08:39:03,2026-08-11 03:32:33,48,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+NV-ab6383d54a79e093,Sam's Club México,Dkny,Be Delicious Ice Pop Very Cherry,,women,250,,357.01,,MXN,in_stock,2026-11-27 08:37:06,2026-08-15 05:14:25,41,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+NV-2ed7e295ad3f11b1,Sam's Club México,Dolce & Gabbana,The Only One Intense,edp,women,100,,1433.89,1686.92,MXN,in_stock,2026-11-27 08:37:06,2026-08-12 02:33:03,41,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+NV-b14a44f73247323f,Sam's Club México,Donna Karan,Ice Pop Berry Bliss,edp,women,50,,503.47,592.28,MXN,in_stock,2026-11-27 08:46:18,2026-08-27 02:40:25,15,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+NV-3bbd9416e210a0a3,Sam's Club México,Elizabeth Taylor,White Diamonds,edt,women,100,,607.82,715.06,MXN,in_stock,2026-11-27 08:42:56,2026-08-15 05:14:08,43,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+NV-b17ec4ba88a17337,Sam's Club México,Givenchy,Gentlemen Only,edt,men,100,,1431.15,,MXN,in_stock,2026-11-27 08:37:52,2026-08-26 14:39:43,43,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+NV-ccc6a176dbaca345,Sam's Club México,Guerlain Paris,L´Homme Ideal,edt,men,150,,1022.18,1277.72,MXN,in_stock,2026-11-27 08:39:49,2026-08-11 03:33:27,44,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+NV-fa3ee57ee9bb1450,Sam's Club México,Guess,Marciano,edt,men,100,,433.91,510.47,MXN,in_stock,2026-11-27 08:36:43,2026-08-15 05:16:19,45,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+NV-21c34b2a6d193b00,Sam's Club México,Guess,Seductive Homme Noir,edt,men,100,,520.86,612.76,MXN,in_stock,2026-11-27 08:37:17,2026-08-15 05:13:43,45,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+NV-12ef27e36a82e075,Sam's Club México,Jean Paul Gaultier,Le Beau Paradise Garden,edp,men,125,,2045.18,2607.62,MXN,in_stock,2026-11-27 08:35:47,2026-08-15 05:13:50,46,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+NV-6e4a3e2e83c9492e,Sam's Club México,Jean Paul Gaultier,Scandal,edt,men,100,,1922.2,,MXN,in_stock,2026-11-27 08:37:06,2026-08-15 05:13:39,43,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+NV-45499e38c2f01f37,Sam's Club México,Lacoste,RED,edt,men,125,,786.99,1124.27,MXN,in_stock,2026-11-27 08:45:56,2026-08-15 05:14:19,44,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+NV-755a12f555be84af,Sam's Club México,Lancome,La Vie Est Belle Rose Extraordinaire,edp,women,100,,2351.87,,MXN,in_stock,2026-11-27 08:37:06,2026-08-11 03:32:33,46,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+NV-2e82ee9c67092b51,Sam's Club México,Lattafa,Lail Malek,edp,unisex,100,,408.22,,MXN,in_stock,2026-11-27 08:38:03,2026-11-21 05:01:20,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+NV-073ff66fc5ca7014,Sam's Club México,Loewe,001,edt,men,100,,1998.94,2351.87,MXN,in_stock,2026-11-27 08:36:30,2026-08-15 05:13:43,44,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+NV-e549a23e033cd1d3,Sam's Club México,Loewe,Earth,edp,women,100,,1998.94,2351.87,MXN,in_stock,2026-11-27 08:45:56,2026-08-15 05:14:31,45,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+NV-aec26137410b5358,Sam's Club México,Oscar De La Renta,Bella Soleil,edp,women,100,,868.68,1021.95,MXN,in_stock,2026-11-27 08:44:22,2026-08-26 14:39:43,42,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+NV-ae16e4f098057d1b,Sam's Club México,Paco Rabanne,One Million,edt,men,200,,2173.01,2556.47,MXN,in_stock,2026-11-27 08:35:58,2026-08-12 02:33:18,47,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+NV-2070ed33857f0673,Sam's Club México,Parfums De Marly,Darley,edp,unisex,125,,3998.91,4704.77,MXN,in_stock,2026-11-27 08:36:30,2026-08-11 03:33:38,47,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+NV-cbace2cbdcce4283,Sam's Club México,Shakira,Dance,edt,women,80,,459.24,,MXN,in_stock,2026-11-21 05:08:39,2026-11-21 05:08:39,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+NV-ac5b47cd3ae6a05b,Sam's Club México,Shakira,Rojo,edp,women,80,,280.81,561.61,MXN,in_stock,2026-11-27 08:41:06,2026-08-11 03:33:38,47,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+NV-4d175d0381c7c86d,Sanborns,ACQUA DI PARMA,LUCE DI ROSA,edp,women,100,,9899,9999,MXN,in_stock,2026-09-06 20:04:39,2026-07-18 09:11:29,24,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+NV-b2d5e3d0f43c81c9,Sanborns,Ariana Grande,GOD IS A WOMAN,edp,women,100,,2358,,MXN,in_stock,2026-11-21 05:32:19,2026-11-21 05:32:19,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-19f74b457786aa3d,Sanborns,Armaf,Odyssey Li'chi Lush,edp,women,100,,1639,2294,MXN,in_stock,2026-11-21 05:31:09,2026-11-21 05:31:09,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-3baf122f071a75e7,Sanborns,BANDERAS,Antonio The Icon Elixir Bálsamo,edp,men,100,08411061137536,1550,,MXN,in_stock,2026-11-21 05:32:25,2026-08-27 14:46:14,42,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-af7db2071e91d74a,Sanborns,BILLIE EILISH,,edp,women,100,,2999,3299,MXN,in_stock,2026-07-28 04:08:58,2026-07-18 09:11:29,6,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+NV-fe990f67d2d0246a,Sanborns,CALVIN KLEIN,CK One Essence,edp,unisex,100,03616303473396,2700,,MXN,in_stock,2026-11-21 05:31:36,2026-07-18 09:11:28,55,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-9c9957912a6d6b14,Sanborns,CALVIN KLEIN,Eternity Aromatic Essence,edp,women,100,03616303476809,3100,,MXN,in_stock,2026-11-21 05:31:36,2026-07-18 09:11:28,55,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-beefd11cecb57612,Sanborns,CARLO CORINTO,Find Your Way Free,edp,men,100,07501095639395,1700,,MXN,in_stock,2026-11-21 05:32:35,2026-07-18 09:11:29,55,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-9e66e2ddfa46c8a3,Sanborns,CHRISTIAN DIOR,DUNE,edt,men,100,,4800,5500,MXN,in_stock,2026-11-21 05:34:02,2026-11-21 05:34:02,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+NV-4e9fa717184c705d,Sanborns,CHRISTIAN DIOR,EAU SAVAGE,edt,men,200,,6300,6500,MXN,in_stock,2026-11-21 05:34:02,2026-11-21 05:34:02,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+NV-d9bbb73e6ab88ac1,Sanborns,DOLCE & GABBANA,Dolce Gabbana Your Devotion,edp,women,100,08058806852189,3950,,MXN,in_stock,2026-11-21 05:31:45,2026-11-04 10:19:58,2,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-5f69a94680ecc5c8,Sanborns,DOLCE & GABBANA,The Only One,edp,women,100,08057971184910,3550,,MXN,in_stock,2026-11-21 05:31:43,2026-07-18 09:11:28,55,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-797be5bffdf30b66,Sanborns,ED HARDY,Christian Audigier,edt,men,100,,909,1268,MXN,in_stock,2026-11-21 05:38:18,2026-11-21 05:38:18,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-0eb9bd01ba1132ac,Sanborns,Giorgio Armani,Acqua di Gioia Intense,edp,women,100,,3199,3599,MXN,in_stock,2026-07-28 04:08:21,2026-07-18 09:11:29,6,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+NV-6baa82ad1407de53,Sanborns,GUCCI,Homme,edt,men,,03616305447715,2900,,MXN,in_stock,2026-11-21 05:33:20,2026-07-18 09:11:29,54,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+NV-aec0bef9245e2b05,Sanborns,ISSEY MIYAKE,A Drop D'issey Essentielle,edp,women,90,03423222091019,2950,,MXN,in_stock,2026-11-21 05:34:14,2026-07-18 09:11:29,55,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-8e8ff08ee3429d9f,Sanborns,ISSEY MIYAKE,Le Sel D'lssey Pour Homme,edt,men,,03423222119683,2920,,MXN,in_stock,2026-11-21 05:34:14,2026-07-18 09:11:29,54,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+NV-748810304ca9ee44,Sanborns,Jean Marc Paris,Sexy Secret Noir,edp,women,,00778628310527,649,,MXN,in_stock,2026-11-21 05:33:23,2026-07-18 09:11:29,55,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+NV-95467d87793c0e26,Sanborns,Jean Paul Gaultier,Divine,,women,100,,3249,5000,MXN,in_stock,2026-07-28 04:06:10,2026-07-18 09:11:28,6,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+NV-14b8d1d8488bcb4b,Sanborns,Jean Paul Gaultier,SUPER PAREJA Le Male Elixir Divine,edp,women,125,,4490,7200,MXN,in_stock,2026-07-28 04:06:10,2026-07-18 09:11:28,6,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+NV-a5d057aa237e12cb,Sanborns,LANCOME,idole aura,edp,women,100,03614273476164,3500,,MXN,in_stock,2026-11-21 05:34:23,2026-07-18 09:11:29,55,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-e4cca41ec5fd15b2,Sanborns,MOSCHINO,Toy 2,edp,women,,08011003839308,2800,,MXN,in_stock,2026-11-21 05:33:13,2026-07-18 09:11:29,55,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+NV-55ccf4d9bc72e437,Sanborns,NAUTICA,Blue,edt,men,100,03616307520386,1000,,MXN,in_stock,2026-08-01 05:06:51,2026-07-18 09:11:29,7,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+NV-240d09ab52b3a39f,Sanborns,PACO RABANNE,Invictus,edt,men,100,03349668515660,2850,,MXN,in_stock,2026-09-30 00:17:37,2026-07-18 09:11:28,37,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+NV-a7ac61a274a7138b,Sanborns,Paris Hilton,Platinum Rush,,women,,,1700,5000,MXN,in_stock,2026-07-28 04:06:10,2026-07-18 09:11:28,6,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0
+NV-933273cd45973e82,Sanborns,PARIS HILTON,Rose Rush,edc,women,,00608940577752,290,,MXN,in_stock,2026-11-21 05:33:49,2026-07-18 09:11:29,55,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+NV-491e67251d7e27b7,Sanborns,RALPH LAUREN,Polo Green,edt,men,200,03605972785879,3590,,MXN,in_stock,2026-11-21 05:33:53,2026-07-18 09:11:29,55,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-d7028267ee2e7b2f,Sanborns,RALPH LAUREN,POLO RED,edt,men,200,,4500,5000,MXN,in_stock,2026-11-21 05:33:53,2026-11-21 05:33:53,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+NV-7a218908d10d0e20,Sanborns,TOUS,Loveme,edp,women,,08436550507584,2450,,MXN,in_stock,2026-11-21 05:32:08,2026-07-18 09:11:29,55,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+NV-5c4a486ac7aba112,Sanborns,Versace,Bright Crystal Absolu,edp,women,90,,1790,3800,MXN,in_stock,2026-07-28 04:06:10,2026-07-18 09:11:28,6,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+NV-b28105264b175376,Sanborns,,Be Delicious Fresh Blossom,edp,women,100,,1399,2500,MXN,in_stock,2026-07-28 04:06:10,2026-07-18 09:11:28,6,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0
+NV-cd26ef7d51325a56,Sanborns,,Phantom Desodorante Miniatura,edp,men,100,,2190,5000,MXN,in_stock,2026-07-28 04:06:10,2026-07-18 09:11:28,6,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0
+NV-b0fc1dea418bf440,Sears México,Afnan,9.A.M,edp,women,100,,932,,MXN,in_stock,2026-09-26 05:22:03,2026-09-26 05:22:03,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+NV-3153518b1ca57a8c,Sears México,AGATHA R PRADA,Agatha Ruiz de la Prada Love Love Love,edt,women,80,08410225524588,1100,,MXN,in_stock,2026-08-10 21:06:11,2026-07-18 09:23:44,8,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+NV-d12757df254c2181,Sears México,Calvin Klein,CK Be,edt,men,100,,999,1199,MXN,in_stock,2026-11-04 11:50:51,2026-07-26 04:15:41,35,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-ae6b95c43ded96b3,Sears México,Carolina Herrera,212 VIP Men,edt,men,100,,2729,3548,MXN,in_stock,2026-11-21 05:42:15,2026-11-21 05:42:15,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-50a3fd7fe98f52cf,Sears México,CK CALVIN KLEIN,A Calvin Klein Free,edt,men,100,00000000000451,1715,2100,MXN,in_stock,2026-11-21 05:51:51,2026-07-18 09:23:46,8,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-6fd49f9835021dae,Sears México,Dolce Gabbana,Q,edp,women,100,,2099,3200,MXN,in_stock,2026-07-28 04:15:34,2026-07-18 09:23:44,6,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+NV-744feb5aa319c706,Sears México,Dumont,Nitro Platinum Pour Homme,edp,men,100,,1129,1524,MXN,in_stock,2026-11-21 05:48:43,2026-11-21 05:48:43,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-f2f458a275b90b73,Sears México,ELIZABETH ARDEN,PROVOCATIVE,edp,women,100,,599,860,MXN,in_stock,2026-07-26 04:20:20,2026-07-18 09:23:46,5,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+NV-5a39e21a484d1e91,Sears México,Fragrance World,Champion Sugar,edp,men,80,,1049,1364,MXN,in_stock,2026-11-21 05:48:48,2026-10-02 04:02:29,7,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-9f644e59a1cdfc0f,Sears México,GUESS,Iconic Blue,edp,men,100,,1750,,MXN,in_stock,2026-11-21 05:43:26,2026-07-18 09:23:45,54,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-25d47ae6f0547ee0,Sears México,Guess,Marciano,edp,women,100,,1199,1500,MXN,in_stock,2026-11-21 05:43:27,2026-11-21 05:43:27,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-8b2a96341f782bbe,Sears México,HOMECARE,Home Ombre Nomade,,men,250,,399,499,MXN,in_stock,2026-11-21 05:47:59,2026-07-18 09:23:46,53,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-b638c42754b5b450,Sears México,HUGO BOSS,The Scent,edp,men,50,03616306970663,2600,,MXN,in_stock,2026-11-21 05:42:32,2026-07-18 09:23:45,54,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-977efbaa0ca934ed,Sears México,L'BEL,Bleu Intense y Live Air,,men,,,690,700,MXN,in_stock,2026-11-21 05:43:41,2026-07-18 09:23:45,54,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+NV-4568ebc2b38cf8fb,Sears México,Lacoste,L.12.12 Blanc,edt,men,175,,2009,2712,MXN,in_stock,2026-11-21 05:43:13,2026-11-21 05:43:13,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-b8edda5e13cc6195,Sears México,Lattafa,Asad,edp,men,,06290362341192,963,,MXN,in_stock,2026-11-21 05:42:22,2026-07-18 09:23:45,9,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+NV-cd0f029cdc1b2afc,Sears México,Lattafa,ECLAIRE Pistache,edp,men,100,,1499,1999,MXN,in_stock,2026-11-21 05:42:22,2026-10-28 08:15:46,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-1fd60f17d1d6da1b,Sears México,MICHAEL KORS,Pour Femme,edp,men,100,00850049716321,2650,,MXN,in_stock,2026-11-21 05:47:37,2026-07-18 09:23:45,54,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-0a9abbca2a69a2b8,Sears México,MONT BLANC,LEGEND SPIRIT,edt,men,200,03386460083287,3590,,MXN,in_stock,2026-11-21 05:46:25,2026-07-18 09:23:45,9,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
+NV-a5a7e1386866a5fb,Sears México,MONTBLANC,Legend,edt,men,100,03386460032681,2750,,MXN,in_stock,2026-11-21 05:45:05,2026-07-18 09:23:44,54,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-aeaa256cbdb9cb51,Sears México,NAUTICA,Náutica Color Green,edt,men,100,03616305943101,840,,MXN,in_stock,2026-11-21 05:43:58,2026-07-18 09:23:45,54,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-8f7eea65affaf662,Sears México,Nautica,Pure Blue,edt,men,100,,995,,MXN,in_stock,2026-11-21 05:43:58,2026-10-15 04:12:27,9,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-79f2a4b064e21e45,Sears México,PACO RABANNE,1 Million Elixir,edp,men,200,03349668600298,4650,,MXN,in_stock,2026-11-21 05:42:26,2026-07-18 09:23:44,54,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-7d3fdf57e43f73f3,Sears México,PACO RABANNE,Invictus Victory Extreme,edp,men,100,03349668588732,3280,,MXN,in_stock,2026-11-21 05:42:25,2026-07-18 09:23:44,54,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-3cabdae84ebcc17e,Sears México,PACO RABANNE,PHANTOM,edt,men,100,03349668582297,2850,,MXN,in_stock,2026-11-21 05:42:28,2026-07-18 09:23:44,54,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
+NV-df797308f39e7f47,Sears México,Perry Ellis,360° Red 4pzs Shower G,edp,women,100,,2499,3500,MXN,in_stock,2026-11-21 05:43:01,2026-11-21 05:43:01,1,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-501d21de978d0400,Sears México,Swiss Army,Military Blue Horizon,edt,men,100,,526,,MXN,in_stock,2026-09-26 05:24:27,2026-07-18 09:23:46,25,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+NV-bc7b73df70887321,Sears México,VERA WANG,,edp,women,100,00688575001778,1450,,MXN,in_stock,2026-10-05 21:28:52,2026-07-18 09:23:46,39,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+NV-a61447d2d00beb12,Sears México,Versace,Eros,,men,100,,1623,,MXN,in_stock,2026-10-02 03:59:12,2026-08-08 20:20:10,12,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+NV-29b94d9a53a5cf2f,Sears México,ZERMAT,Incontro con desodorante,parfum,men,,00693235830889,950,,MXN,in_stock,2026-11-21 05:44:36,2026-07-18 09:23:45,54,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+NV-56296d506d8d43f3,Sears México,,Dreams Sunset,edp,women,90,,1499,3000,MXN,in_stock,2026-07-28 04:15:34,2026-07-18 09:23:44,6,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0
+NV-245a5a48b0eb80f3,Sears México,,New York Women Tradicional,edp,women,100,,1599,2500,MXN,in_stock,2026-07-28 04:15:34,2026-07-18 09:23:44,6,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0
+NV-52c5f769fd85d4c9,Sephora México,ARAMIS,INTUITION,edp,men,,,3500,,MXN,in_stock,2026-11-21 05:53:23,2026-07-19 10:55:05,53,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+NV-62c3ae2b6a351844,Sephora México,BALMAIN,LES ETERNELS ROSE DE SOIE,edt,unisex,,,800,,MXN,in_stock,2026-11-21 05:53:09,2026-09-04 15:31:56,33,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+NV-40348a3010d6f0d0,Sephora México,BURBERRY,GODDESS,edp,women,,,850,,MXN,out_of_stock,2026-11-21 05:54:16,2026-07-18 09:24:46,55,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+NV-fbfe05afb39e060d,Sephora México,BURBERRY,GODDESS,edp,women,,,3900,,MXN,out_of_stock,2026-11-21 05:54:40,2026-09-22 23:41:56,22,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+NV-03d1257de731161b,Sephora México,CAROLINA HERRERA,GOOD GIRL,edp,women,,,3690,,MXN,in_stock,2026-11-21 05:52:57,2026-10-16 07:11:02,9,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+NV-0cec93bc1e8445cf,Sephora México,CHANEL,DESODORANTE STICK,,,,,990,,MXN,in_stock,2026-11-21 05:53:41,2026-07-18 09:24:56,53,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+NV-72ee887c95226179,Sephora México,CHANEL,,edp,women,,,3950,,MXN,in_stock,2026-11-21 05:53:44,2026-07-18 09:24:24,51,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+NV-70b1031ee20a269a,Sephora México,CHANEL,,edt,women,,,3290,,MXN,out_of_stock,2026-11-21 05:53:41,2026-07-18 09:24:56,52,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+NV-8f9721249ffcf05d,Sephora México,CHANEL,,edt,women,,,3950,,MXN,in_stock,2026-11-21 05:53:46,2026-07-19 10:55:33,53,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+NV-00e04a311ae12cbf,Sephora México,DIOR,SAUVAGE,parfum,men,200,,6490,,MXN,in_stock,2026-11-21 05:52:49,2026-07-18 09:25:00,54,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-22c7c8601ccaf1d0,Sephora México,DOLCE&GABBANA,THE ONE,,men,100,,3450,,MXN,out_of_stock,2026-11-21 05:54:13,2026-07-18 09:25:16,55,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-bbfef6a39e783216,Sephora México,GIORGIO ARMANI,ARMANI ACQUA DI GIÒ ELIXIR,,men,,,4250,,MXN,out_of_stock,2026-11-21 05:54:15,2026-07-18 09:25:17,55,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+NV-816cd99f0167a0b7,Sephora México,GUERLAIN,AQUA ALLEGORIA FLORABLOOM PERLE,edp,,,,3770,,MXN,in_stock,2026-11-21 05:53:19,2026-07-18 09:24:36,54,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+NV-6517bd991a4bd24d,Sephora México,GUERLAIN,AQUA ALLEGORIA ROSA ROSSA FORTE,edp,women,,,2900,,MXN,in_stock,2026-11-21 05:53:28,2026-07-19 10:55:33,53,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+NV-9ea33de41235827b,Sephora México,HUGO BOSS,BOSS BOTTLED ABSOLU INTENSE,parfum,men,,,3800,,MXN,out_of_stock,2026-11-21 05:54:15,2026-07-18 09:24:54,54,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+NV-a0228adf6cd2818d,Sephora México,JEAN PAUL GAULTIER,SCANDAL POUR HOMME,edt,men,,,3570,,MXN,out_of_stock,2026-11-21 05:53:39,2026-07-19 10:54:42,53,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+NV-572e1f977c01ef45,Sephora México,JULIETTE HAS A GUN,MMMM,parfum,unisex,,,3500,,MXN,in_stock,2026-11-21 05:53:46,2026-07-18 09:25:04,55,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+NV-3c3c3818f7b119d1,Sephora México,KAYALI,EDEN SPARKLING LYCHEE 39,edp,unisex,,,2665,,MXN,out_of_stock,2026-11-21 05:53:13,2026-08-01 04:43:41,48,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+NV-55f9cc0c60073572,Sephora México,KAYALI,FREEDOM MUSK LATTE 41,edp,,,,3775,,MXN,in_stock,2026-11-21 05:53:17,2026-07-19 10:55:03,53,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+NV-0768187cd044feaa,Sephora México,KAYALI,YUM BOUJEE MARSHMALLOW 81 INTENSE,edp,unisex,,,2665,,MXN,in_stock,2026-11-21 05:52:55,2026-07-19 10:54:30,53,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+NV-b744c511272b3686,Sephora México,LANCÔME,IDÔLE POWER L' INTENSE,edp,women,,,3950,,MXN,out_of_stock,2026-11-21 05:54:29,2026-07-19 10:55:07,53,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+NV-cb479ca453b30915,Sephora México,LANCÔME,LA VIE EST BELLE,edp,women,,,2758,3940,MXN,out_of_stock,2026-11-21 05:54:26,2026-07-18 09:24:20,55,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+NV-24fea3e088571818,Sephora México,MOSCHINO,TOY BOY,,men,,,850,,MXN,out_of_stock,2026-11-21 05:52:51,2026-07-18 09:24:03,54,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+NV-5f3f3c8bb955d630,Sephora México,PRADA,PARADIGME,edp,men,,,4100,,MXN,out_of_stock,2026-11-21 05:53:35,2026-07-19 10:54:51,53,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+NV-34b1dbef1379cf05,Sephora México,PRADA,PARADOXE INTENSE,edp,women,,,2605,,MXN,out_of_stock,2026-11-21 05:52:55,2026-11-21 05:52:55,1,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+NV-02936c0a3f489617,Sephora México,TOM FORD,ÉBÈNE FUMÉ,,unisex,10,,6700,,MXN,out_of_stock,2026-11-21 05:54:06,2026-07-19 10:55:21,53,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NV-ea0814618f165c75,Sephora México,VALENTINO,BORN IN ROMA HAIR & GOLDEN COCONUT,edp,women,,,990,,MXN,in_stock,2026-11-21 05:53:03,2026-08-31 15:57:49,36,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+NV-a0af71de85ac8067,Sephora México,VERSACE,EROS,edp,men,,,3500,,MXN,out_of_stock,2026-11-21 05:54:02,2026-07-18 09:24:44,54,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+NV-5222aded6a87096f,Sephora México,YVES SAINT LAURENT,MYSLF,edp,men,,,2960,,MXN,out_of_stock,2026-11-21 05:53:28,2026-07-18 09:24:07,54,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+NV-a50901675c5896eb,Suburbia,ABERCROMBIE & FITCH,Away Tonight,edp,women,,,1850,1850,MXN,in_stock,2026-10-01 03:07:25,2026-07-19 13:23:30,35,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+NV-b40464372d1e7d80,Suburbia,ANFAR,Adyan,edp,women,,,1090,1300,MXN,in_stock,2026-10-01 03:04:35,2026-09-10 20:02:06,11,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+NV-01fe55c6744f9bb0,Suburbia,ANTONIO BANDERAS,The Icon Elixir,edp,women,,08410190638938,1500,1500,MXN,in_stock,2026-10-01 03:07:30,2026-07-19 13:21:54,35,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+NV-0fde427a88d2a75e,Suburbia,ANTONIO BANDERAS,The Secret Absolu,edp,men,,08411061107003,1350,1350,MXN,in_stock,2026-10-01 03:05:31,2026-07-19 13:19:05,36,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+NV-326ce773d89583be,Suburbia,ARMAF,Club De Nuit,parfum,men,,,1947,1947,MXN,in_stock,2026-10-01 03:04:41,2026-07-19 13:19:27,16,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+NV-87021f08f2d85212,Suburbia,ARMAF,Hunter Killer y Club de Nuit Intense,edp,men,,,2072,2300,MXN,in_stock,2026-10-01 03:04:41,2026-07-19 13:20:53,35,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+NV-c6fa3851ede70dc1,Suburbia,CARTIER,Declaration,edt,men,,,2590,2700,MXN,in_stock,2026-10-01 03:04:57,2026-07-19 13:29:38,35,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+NV-9fc3321687cb821c,Suburbia,COLOURS ME,Neon Pink,edp,women,,,495,495,MXN,in_stock,2026-10-01 03:07:19,2026-07-19 13:20:18,35,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+NV-c1adc20c29a4067e,Suburbia,DISNEY,,eau_fraiche,women,,07506110690474,129,129,MXN,in_stock,2026-10-01 03:15:17,2026-09-30 03:20:09,2,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+NV-2a82644e2feccf8e,Suburbia,E ARDEN,Elizabeth Arden Splendor,edp,women,,,828,985,MXN,in_stock,2026-10-01 03:03:36,2026-07-19 13:18:46,35,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+NV-3e8f358a34c4172f,Suburbia,FIFA WORLD CUP,OFICIALES 2026,edp,unisex,,,2550,2550,MXN,in_stock,2026-10-01 03:04:27,2026-07-19 13:19:37,35,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+NV-eac9343f19038c0b,Suburbia,HUGO BOSS,,edt,men,,00737052766775,2930,2930,MXN,in_stock,2026-10-01 03:06:07,2026-07-19 13:22:42,35,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+NV-1915dda288f0041d,Suburbia,JEAN MARC PARIS,Homme Noir,edt,men,,,597.99,999,MXN,in_stock,2026-10-01 03:10:41,2026-07-19 13:19:21,35,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+NV-aa80ca92e6302610,Suburbia,KHADLAJ PERFUMES,Icon,edp,men,,,1390,1500,MXN,in_stock,2026-10-01 03:03:47,2026-07-19 13:19:10,35,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+NV-1a37b2a2a022cf0b,Suburbia,LATTAFA,Atheeri,edp,women,,,1806,2347.8,MXN,in_stock,2026-10-01 03:05:47,2026-08-01 05:41:46,31,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+NV-59e24718923a758e,Suburbia,LATTAFA,Hala,edp,unisex,,,836.87,1169,MXN,in_stock,2026-10-01 03:04:48,2026-07-19 13:27:16,16,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+NV-b668619d2d17da1a,Suburbia,LATTAFA,Ra`ed Silver,edp,unisex,,,1065,1384.5,MXN,in_stock,2026-10-01 03:03:50,2026-07-19 13:20:10,35,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+NV-b805ec64f10bf1bc,Suburbia,LE CHAMEAU,Espada,edp,unisex,,,1106,1437.8,MXN,in_stock,2026-10-01 03:04:05,2026-07-19 13:26:43,35,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+NV-7274c4b3d39a3a25,Suburbia,MAISON ALHAMBRA,The White Cloud,edp,unisex,,,1150,1500,MXN,in_stock,2026-10-01 03:04:20,2026-07-19 13:19:47,35,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+NV-96eefcbd2508c694,Suburbia,MAISON MARGIELA,On A Date,edt,unisex,,,2990,3500,MXN,in_stock,2026-10-01 03:08:29,2026-07-19 13:19:53,35,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+NV-b60807b2d9a4c525,Suburbia,MARC JACOBS,Daisy,edt,women,,03616305266705,3150,3150,MXN,in_stock,2026-10-01 03:06:09,2026-07-19 13:23:01,35,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+NV-7ccafd5aeb4825bc,Suburbia,MOSCHINO,TOY 2 PEARL,edp,unisex,,08011003907212,2800,2800,MXN,in_stock,2026-10-01 03:04:05,2026-09-10 19:47:25,11,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+NV-5af69b45f54732eb,Suburbia,OSCAR DE LA RENTA,,edp,women,,,2600,2600,MXN,in_stock,2026-10-01 03:04:32,2026-07-19 13:19:00,36,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+NV-56c7113c4d3d8ad2,Suburbia,PARIS CORNER,Khair Pistachio,edp,unisex,,,892.59,989,MXN,in_stock,2026-10-01 03:04:02,2026-07-19 13:18:50,35,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+NV-3d343164e0462878,Suburbia,PARIS HILTON,y Dazzle,edp,women,,,1609.25,1834.54,MXN,in_stock,2026-10-01 03:05:52,2026-09-23 06:42:21,5,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+NV-5970bf37ab2cd953,Suburbia,PARIS HILTON,,eau_fraiche,women,,00883991072030,290,290,MXN,in_stock,2026-10-01 03:06:33,2026-07-19 13:21:05,32,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+NV-d018df321679b52d,Suburbia,PARIS HILTON,,edt,unisex,,,1715.56,1955.73,MXN,in_stock,2026-10-01 03:08:38,2026-09-10 19:44:12,11,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+NV-f0d0c4523225ac62,Suburbia,RASASI,Hawas,edp,men,,,1460,1600,MXN,in_stock,2026-10-01 03:05:11,2026-07-19 13:20:04,35,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+NV-e838408025bd0b40,Suburbia,RASASI,Hawas,edp,unisex,,,1436,1723,MXN,in_stock,2026-10-01 03:03:41,2026-07-19 13:21:45,35,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+NV-f0b80bcd4725ec66,Suburbia,VINCE CAMUTO,Ciao,edp,women,,,895.23,1290,MXN,in_stock,2026-10-01 03:05:03,2026-08-27 03:54:49,24,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+NV-eecd1d0877bb4df7,Suburbia,ZERMAT,,edp,men,,,799,999,MXN,in_stock,2026-10-01 03:05:29,2026-07-19 13:27:56,35,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+NV-94521acd0f138da9,Walmart México,Burberry,London Floral,edp,women,100,05045252668085,1049.99,,MXN,in_stock,2026-07-11 19:42:54,2026-07-11 19:42:54,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0
+NV-2cf7097fdd65c709,Walmart México,Issey Miyake,Le Sel d'Issey,edt,unisex,150,03423222106331,4019,4966,MXN,in_stock,2026-08-15 17:44:11,2026-08-15 17:44:11,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0
+NV-be01807be59e6142,Walmart México,,1000 de Jean Patou Eau de de toilette,,women,29.57,05050456020737,1169,1288,MXN,in_stock,2026-09-14 20:39:55,2026-08-15 17:50:32,7,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0
+NV-a1080d86bfa97160,Walmart México,,A CENTER 4 unidades con estampado floral y vainilla,parfum,women,100,00463525416280,1709,1938,MXN,in_stock,2026-09-12 22:48:15,2026-08-25 16:55:57,3,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0
+NV-09aa9ae2c387e969,Walmart México,,aceite Al Rehab Carnival concentrado con aplicador rollerball,parfum,women,6,06281110003608,529,615,MXN,in_stock,2026-09-16 23:51:30,2026-09-16 23:51:30,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0
+NV-d56fcf77695cfed4,Walmart México,,Aceite de Studio Impresión Tabaco Oud,parfum,women,10,00690443524982,679,734,MXN,in_stock,2026-09-15 18:30:26,2026-08-27 16:51:59,7,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0
+NV-15a67c80fbf57899,Walmart México,,AGATHA LOOK KOOL,edt,women,80,08410225551867,487,785,MXN,in_stock,2026-09-16 23:47:11,2026-07-19 13:59:52,10,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0
+NV-d4242bea53e78240,Walmart México,,Al Absar Berry Buzz,edp,unisex,100,05055810060367,1439,,MXN,in_stock,2026-09-16 23:50:19,2026-08-01 06:06:52,10,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0
+NV-300db94b48eca84d,Walmart México,,Anfar Rituals Of Chef Doeuvre Intense,parfum,unisex,80,06294022301441,1239,1349,MXN,in_stock,2026-09-08 02:58:37,2026-07-24 06:09:53,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0
+NV-14850f4b8f02dcca,Walmart México,,Bois 1920 Itruk por Bois 1920,edp,women,,08056459102484,4799,5459,MXN,in_stock,2026-09-24 07:33:26,2026-07-11 19:36:48,9,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,1,0,0,0
+NV-ac0b44732d94c86d,Walmart México,,Burberry Brit Sheer,edt,women,100,05045410703115,648,1045,MXN,in_stock,2026-09-24 07:38:33,2026-07-11 19:42:54,9,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0
+NV-dae6719282c364c8,Walmart México,,BURBERRY Weekend,edp,women,100,,989,1143,MXN,in_stock,2026-09-13 21:39:56,2026-08-26 20:16:03,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0
+NV-906668458b1938b9,Walmart México,,Comptoir Sud Pacifique Matin Calin,edt,women,97.59,00708123534609,6679,7863,MXN,in_stock,2026-09-13 21:57:28,2026-08-15 07:19:57,7,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0
+NV-a371a792cb92af35,Walmart México,,corporal Bioscents Men Society blue oxygen,,men,200,07500312077606,79,,MXN,in_stock,2026-09-24 07:30:23,2026-07-11 18:35:19,11,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0
+NV-7f2c78216477432e,Walmart México,,corporal Cosmetic Lab sweet,,,245,07501791610278,65,,MXN,in_stock,2026-09-16 23:38:07,2026-08-15 07:22:17,7,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0
+NV-c0041c8b290e8b4c,Walmart México,,Demeter Blood Lime Pick Me Up,parfum,unisex,100,00648389645384,2229,2511,MXN,in_stock,2026-09-03 17:51:23,2026-09-03 17:51:23,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0
+NV-ff71c588ad9678d0,Walmart México,,DEMETER Silvery Tip Pekoe,parfum,,30,00648389343372,899,1025,MXN,in_stock,2026-08-15 07:59:38,2026-08-15 07:34:15,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,1,0,0
+NV-570c504cb658bb6a,Walmart México,,Dumont Nitro Green,edp,unisex,100,03760060761903,819,1023,MXN,in_stock,2026-09-13 22:08:19,2026-08-15 08:07:27,7,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0
+NV-86bbd108ae256dc8,Walmart México,,ESTIARA 3 D'Emperor,edp,women,100.55,06294015151602,779,883,MXN,in_stock,2026-09-13 22:17:09,2026-08-15 08:23:20,7,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0
+NV-9e6c5fce93d1452a,Walmart México,,FERRAGAMO,edt,women,100,08056860210815,927.31,,MXN,in_stock,2026-09-14 20:17:38,2026-08-15 08:30:07,7,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0
+NV-a31a35f04278d88e,Walmart México,,Flavia KissMe,edp,women,100,06294015151732,899,994,MXN,in_stock,2026-09-14 20:19:44,2026-08-15 08:32:50,7,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0
+NV-d122f75dcd3ec670,Walmart México,,French Connection Fcuk Connect,edt,women,100,00085715674029,479,524,MXN,in_stock,2026-09-14 20:25:19,2026-08-15 08:41:32,7,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0
+NV-87e9cf2951f4442f,Walmart México,,IL Bacio de Borghese para mujeres,edp,women,118.29,00464143152413,741.99,1060.49,MXN,in_stock,2026-09-24 07:34:27,2026-07-11 19:38:21,9,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0
+NV-14124ec668060728,Walmart México,,Juliette Has A Gun Banana Rush,edp,women,5,03760022736024,709,781,MXN,in_stock,2026-09-14 20:45:41,2026-08-15 18:02:09,6,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0
+NV-2968c969794dc883,Walmart México,,Kate Spade New York Cherie,edp,women,10,03386460136365,989,1129,MXN,in_stock,2026-09-14 20:47:52,2026-08-15 18:03:56,6,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0
+NV-3df657254916279a,Walmart México,,Narciso Rodriguez Intense,edp,women,50,03423222121273,1549,1828,MXN,in_stock,2026-09-10 21:07:44,2026-08-15 18:52:31,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0
+NV-6535841151675f85,Walmart México,,Sand Fog Berries & Cream Oil,edp,women,50,00460445080287,1009,1202,MXN,in_stock,2026-09-15 18:50:42,2026-08-18 07:34:10,6,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0
+NV-cedf83d54e8625f5,Walmart México,,Sexual Noir Michel Germain,edt,women,,00778628216089,1900,,MXN,in_stock,2026-09-15 18:01:34,2026-08-15 18:37:41,5,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,1,0,0,0
+NV-3de3d4150c9d822e,Walmart México,,Swiss Arabian Musk Al Arais aceite,parfum,women,24,06295124048388,469,541,MXN,in_stock,2026-09-16 23:18:16,2026-09-08 02:27:29,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0
+NV-79c420a2d092bd6b,Walmart México,,Zara Red Temptation,edp,women,30,00460722743331,1189,1421,MXN,in_stock,2026-09-16 23:38:03,2026-08-25 06:41:25,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0

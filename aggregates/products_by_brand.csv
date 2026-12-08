@@ -1,0 +1,523 @@
+brand,rows,stores
+Genérica,3431,5
+Lattafa,2958,9
+Armaf,2460,9
+CAROLINA HERRERA,1734,12
+Versace,1294,12
+Guess,1217,10
+Al Haramain,1125,8
+Dior,997,10
+Paco Rabanne,987,10
+Calvin Klein,986,12
+PERRY ELLIS,975,10
+Dolce & Gabbana,972,9
+Afnan,937,8
+Giorgio Armani,923,11
+Maison Alhambra,920,8
+Givenchy,901,10
+Jean Paul Gaultier,876,11
+HUGO BOSS,865,12
+Cuba,841,9
+Guerlain,825,10
+Rasasi,815,7
+Yves Saint Laurent,770,10
+CA Perfume,716,3
+CHANEL,677,9
+ARIANA GRANDE,675,12
+TOM FORD,672,12
+Demeter,668,4
+Burberry,614,12
+BHARARA,594,8
+PARIS HILTON,574,10
+RABANNE,542,10
+BENETTON,521,9
+ANTONIO BANDERAS,520,10
+Fragrance World,511,7
+Swiss Arabian,498,8
+Bvlgari,488,9
+Gucci,483,9
+Jafra,478,5
+Salvatore Ferragamo,470,10
+Ralph Lauren,466,9
+Valentino,461,11
+Moschino,455,12
+Lacoste,441,9
+Genérico,438,1
+Acqua Di Parma,428,10
+Hermes,426,7
+Prada,417,9
+Victoria's Secret,411,9
+TOUS,406,9
+Loewe,404,11
+KENZO,402,10
+Elizabeth Arden,401,10
+Coach,398,11
+Azzaro,377,10
+JO MILANO,363,7
+Marc Jacobs,362,11
+MAISON MARGIELA,353,8
+Montblanc,351,11
+Creed,341,9
+Nautica,334,10
+Emper,331,6
+Jimmy Choo,328,10
+Issey Miyake,327,10
+MONTALE,327,8
+Khadlaj,315,7
+Zermat,314,8
+LANCOME,309,9
+DKNY,305,11
+Ajmal,303,6
+CARLO CORINTO,303,10
+FERRIONI,303,9
+Orientica,285,8
+Mancera,283,8
+New Brand,283,4
+Hermès,281,4
+Jo Malone London,277,4
+TOMMY HILFIGER,267,9
+Davidoff,261,10
+Anfar,259,6
+Lancôme,257,8
+Juicy Couture,255,12
+XERJOFF,255,8
+OSCAR DE LA RENTA,254,9
+PARFUMS DE MARLY,254,8
+Risala,254,5
+Bath & Body Works,253,6
+Ard Al Zaafaran,252,6
+MICHEL GERMAIN,252,8
+ADOLFO DOMINGUEZ,248,10
+Cacharel,245,9
+RIIFFS,243,7
+ABERCROMBIE & FITCH,237,10
+Narciso Rodriguez,232,6
+Al-Rehab,231,4
+FERRAGAMO,231,8
+Elizabeth Taylor,228,8
+Lomani,226,4
+de,224,1
+Britney Spears,221,10
+Donna Karan,217,7
+FRENCH AVENUE,217,8
+Hamidi,216,6
+GENERICA,213,3
+HALLOWEEN,213,9
+BYREDO,211,7
+Liz Claiborne,211,7
+NINA RICCI,204,10
+para,203,1
+Diptyque,199,4
+Mugler,198,10
+MAISON FRANCIS KURKDJIAN,197,8
+PARIS CORNER,196,7
+Mont Blanc,195,7
+Viktor & Rolf,195,10
+Jo Malone,188,4
+NATURAL SCENTS,187,4
+Botella,186,1
+MIRIS,186,3
+SHAKIRA,186,9
+Tiziana Terenzi,181,6
+Jennifer Lopez,178,8
+Cartier,175,8
+DOLCE&GABBANA,172,6
+Michael Kors,170,10
+RAYHAAN,170,6
+Zimaya,169,7
+Disney,161,7
+L'bel,160,3
+Sólido,160,1
+ARABIYAT,155,6
+Police,154,3
+Penhaligon's,153,3
+VICTORIA S SECRET,152,1
+ADIDAS,150,10
+Bond No. 9,148,5
+Vince Camuto,146,6
+Fragluxe,145,3
+JULIETTE HAS A GUN,143,6
+Arabian Oud,141,4
+AZHA,141,4
+Derek Lam,140,6
+ZAKAT,140,5
+Ard,139,1
+CHRISTIAN DIOR,137,6
+CLEAN,137,4
+KATY PERRY,136,10
+SOL DE JANEIRO,135,6
+Michael Malul,134,6
+PHLUR,132,4
+Banana Republic,130,4
+JEAN MARC PARIS,130,7
+CK,128,2
+Kenneth Cole,127,7
+Estee Lauder,125,6
+PEPE JEANS,125,7
+Kilian Paris,124,2
+DUMONT,123,6
+Nishane,119,5
+United Colors of Benetton,119,6
+Chloe,118,4
+Le Labo,116,6
+Alyssa Ashley,115,4
+Diesel,113,8
+Flavia,113,7
+Armani,111,5
+Revlon,111,11
+MERCEDES BENZ,106,7
+Reyane Tradition,106,3
+Jovan,105,6
+4711,104,3
+Bálsamo,104,1
+Generic,104,2
+SABRINA CARPENTER,103,9
+Kilian,102,6
+Rochas,101,5
+Aceite,100,1
+Animale,100,10
+Clinique,100,11
+Fila,100,6
+LE MONDE GOURMAND,100,4
+Mercedes-Benz,100,3
+PACIFICA,100,7
+Dumont Paris,99,5
+KAYALI,99,5
+Avon,98,5
+Hollister,98,8
+Roberto Cavalli,98,3
+Zara,98,4
+BILLIE EILISH,97,10
+Lalique,97,7
+Roze Parfums,97,1
+inspirado,96,1
+Atomizador,95,1
+Bond no 9,94,2
+Cyzone,94,3
+Roja Parfums,94,4
+Montale Paris,91,1
+Tumi,91,5
+Nusuk,88,6
+KHADLAJ PERFUMES,87,5
+La Rive,87,5
+Natura,85,2
+Atkinsons,84,6
+BANDERAS,84,6
+CR7,83,8
+CRISTIANO RONALDO,83,8
+Bodycology,80,6
+Lolita Lempicka,80,8
+ésika,80,2
+Geparlys,79,3
+Ted Lapidus,79,6
+Al,77,1
+AHMED AL MAGHRIBI,75,5
+Amouage,75,7
+Lanvin,75,6
+Sarah Jessica Parker,75,3
+Boucheron,74,5
+ESCADA,74,7
+YUYA,74,8
+AGATHA RUIZ DE LA PRADA,72,8
+Joop!,72,9
+LATTAFA PERFUMES,72,3
+THOMAS KOSMALA,72,6
+YSL,72,4
+Bebe,71,8
+Dolce,71,1
+ROGER & GALLET,71,4
+AVANTEL,70,1
+Bentley,70,8
+DEEZER,69,1
+Guy Laroche,69,6
+BELLAVITA,68,3
+Franck Olivier,68,5
+Curve,67,6
+Jaguar,67,3
+Philosophy,67,3
+THE SHAVING CO,67,3
+English Laundry,66,4
+Maison,66,3
+Spray,66,1
+V Canto,66,4
+JYE,65,2
+LORENZO PAZZAGLIA,65,5
+RACHEL ZOE,65,3
+Alfred Dunhill,64,4
+Jenny Glow,64,2
+Marvel,64,5
+Arabian,63,1
+Body Fantasies,63,6
+Halston,63,7
+Maison d'Orient,63,2
+AMARAN,62,5
+Emanuel Ungaro,62,3
+Coty,61,9
+MIND GAMES,61,5
+True Religion,61,7
+VERA WANG,61,8
+David Beckham,60,7
+MCM,60,6
+POLO RALPH LAUREN,60,2
+VICTORIA DEL COMERCIO,60,1
+Elie Saab,59,4
+Trussardi,59,3
+Al Rehab,58,2
+Boss,58,7
+Etat Libre D'Orange,58,2
+Fred Hayman,58,3
+Gloria Vanderbilt,58,9
+Thierry Mugler,58,5
+ARMANI BEAUTY,57,4
+Clive Christian,57,5
+FRCOLOR,57,1
+GRANDEUR,57,5
+Khalis,57,2
+SCENT BEAUTY,57,4
+Tommy Bahama,57,3
+Ellis Brooklyn,56,3
+LOCCITANE,56,3
+REDONE,56,2
+Sapil,56,3
+ARABIYAT PRESTIGE,55,7
+FINE PERFUMERY,55,2
+J. Del Pozo,55,4
+Frederic Malle,54,3
+Memo Paris,54,3
+NABEEL,54,3
+Pascal Morabito,54,3
+So…?,54,2
+Balmain,53,3
+FINLEYS,53,1
+WOMEN'SECRET,53,3
+ADOLFO DOMÍNGUEZ,52,3
+COMMODITY,52,4
+SEPHORA COLLECTION,52,1
+Brut,51,8
+Colour Me,51,6
+Jessica Simpson,51,7
+KAJAL,51,4
+Atralia,50,4
+Baluue,50,1
+Chopard,50,5
+Body,49,1
+Carven,49,4
+Ed Hardy,49,8
+MUTIO,49,1
+Dana,48,3
+GAME OF SPADES,48,4
+Moncler,48,7
+AJYAD,47,3
+Esencias Finas,47,1
+Furla,47,3
+Hybrid & Company,47,4
+Tocca,47,3
+BORNTOSTANDOUT,46,5
+CARRERA,46,7
+Karl Lagerfeld,46,5
+Maja,46,5
+Mauboussin,46,4
+PRORASO,46,5
+BDK Parfums,45,5
+Hummer,45,6
+Jacques Bogart,45,4
+Maison Louis Marie,45,5
+Memo,45,4
+MOROCCANOIL,45,6
+Sisley,45,4
+VIKTOR&ROLF,45,5
+Geoffrey Beene,44,7
+JESUS DEL POZO,44,6
+TUBBEES,44,4
+Alfred Sung,43,3
+BARBEST,43,2
+Bioscents,43,5
+JESÚS DEL POZO,43,5
+John Varvatos,43,4
+Khalis Perfumes,43,2
+Myrurgia,43,3
+PATEK MAISON,43,6
+Tory Burch,43,6
+Abercrombie,42,3
+Acqua,42,1
+AMARAN PARFUMS,42,4
+Antonio Puig,42,8
+Aramis,42,9
+Grés,42,1
+INITIO PARFUMS PRIVES,42,3
+Jean Patou,42,2
+KATE SPADE,42,6
+LE CHAMEAU,42,6
+MISSGUIDED,42,3
+RALPH LAUREN FRAGRANCES,42,2
+Solinotes Paris,42,5
+ANNICK GOUTAL,41,4
+Iceberg,41,3
+Merve,41,3
+OLEUM VITAE,41,2
+Oscar,41,1
+Serge Lutens,41,2
+Yardley London,41,4
+ADYAN,40,4
+ASSALA PRIME,40,6
+RUE BROCA,40,4
+SCALPERS,40,5
+TOMMY,40,3
+VANLIG,40,3
+Yves,40,1
+ALEXANDRE J,39,4
+Boadicea The Victorious,39,3
+Bod Man,39,6
+ESCENTRIC MOLECULES,39,4
+Nicki Minaj,39,6
+Esika,38,3
+Laura Biagiotti,38,3
+Lili Pink,38,1
+Nasomatto,38,5
+Tiffany & Co.,38,5
+Twins,38,1
+VICTORINOX,38,7
+AL WATANIAH,37,3
+AXE,37,4
+Dunhill,37,7
+Eze,37,3
+Healeved,37,1
+kensie,37,4
+LOrientale Fragrances,37,4
+Ocean Pacific,37,3
+ORIGINAL PENGUIN,37,7
+Akro,36,5
+Beaupretty,36,1
+GLOSSIER,36,4
+JP GAULTIER,36,1
+Organizador,36,1
+WOMEN SECRET,36,5
+WOODLAND,36,1
+A Center,35,3
+GRES,35,6
+MATIERE PREMIERE,35,3
+My Perfumes,35,3
+Paloma Picasso,35,6
+Playboy,35,4
+SUPERZ. BUDAPEST,35,2
+VIKING REVOLUTION,35,4
+VIKTOR AND ROLF,35,2
+ATTAR COLLECTION,34,4
+C CORINTO,34,2
+CARNER BARCELONA,34,5
+Charlotte Tilbury,34,4
+Christian Siriano,34,4
+Ellen Tracy,34,3
+ESSENTIAL PARFUMS,34,3
+Just Juice,34,3
+L'Occitane,34,5
+MUSH MUSH,34,3
+Pierre Cardin,34,3
+APRÉS,33,2
+Atelier Des Ors,33,5
+AZIDWERYQ,33,1
+B SPEARS,33,2
+CHRISTIAN AUDIGIER,33,5
+EL GANSO,33,4
+Franck Boclet,33,2
+MAST PERFUME,33,5
+Missoni,33,5
+Parfums De Coeur,33,3
+Sean John,33,5
+Ulric de Varens,33,5
+VICTORIA´S SECRET,33,4
+CASAMORATI DAL 1888,32,2
+Catherine Malandrino,32,3
+Ckuakiwu,32,1
+CLUBMAN,32,3
+DIANE CASTEL,32,3
+Fraiche,32,1
+STELLA DUSTIN,32,4
+XOXO,32,8
+árabe,32,1
+Abaodam,31,1
+Adolfo,31,1
+B BHARARA,31,1
+FOMIYES,31,1
+GULF ORCHID,31,2
+Molinard,31,3
+Nanette Lepore,31,4
+Paris,31,1
+Paul Sebastian,31,3
+REBECCA MINKOFF,31,3
+RUBI PERFUMERIA,31,1
+Salvador Dali,31,2
+Sol,31,1
+STEPHANE HUMBERT LUCAS,31,3
+TEHAUX,31,1
+Bois 1920,30,3
+Giorgio Beverly Hills,30,2
+Hawas,30,5
+Marcela Caballero,30,1
+ASDAAF,29,5
+Clarins,29,6
+Fragrance Story,29,2
+Grisi,29,5
+Jessica McClintock,29,5
+JOSUE ECHAVARRIA,29,2
+NANOFORT,29,2
+Reebok,29,4
+Rihanah,29,2
+Sospiro,29,3
+UNSCRIPTED,29,2
+Beverly Hills Polo Club,28,4
+Ferrari,28,8
+Initio,28,6
+Maurer & Wirtz,28,2
+minkissy,28,1
+Usher,28,3
+Z4,28,1
+Anna Sui,27,2
+Botellas,27,1
+DOLCE AND GABBANA,27,1
+Dsquared2,27,3
+for,27,1
+Good Chemistry,27,3
+Gritti,27,3
+Kenneth,27,1
+MATIN MARTIN,27,5
+Royalty By Maluma,27,3
+SIXTY SIX,27,2
+The,27,1
+Beavorty,26,1
+Calgon,26,3
+D.S. & Durga,26,3
+E ARDEN,26,2
+Estée Lauder,26,5
+KING OF KINGS,26,5
+LAN,26,1
+MAGICLULU,26,1
+Molton Brown,26,3
+Moresque,26,3
+Origen,26,1
+PANIER DES SENS,26,3
+Pink Sugar,26,5
+VICTORIAS SECRET,26,5
+Wedhapy,26,1
+Zoha,26,3
+Atelier Cologne,25,3
+AZHA PERFUMES,25,3
+BDK,25,5
+C PREME,25,1
+Cerruti 1881,25,4
+Dignite,25,1
+Goldfield & Banks,25,3
+J COUTURE,25,2
+Jo,25,1
+Monotheme,25,3
+Odyssey,25,7
+Pino Silvestre,25,3
+POPETPOP,25,1
+RARE BEAUTY,25,4
+REYANE,25,3
+Skylar,25,3
+VICTORIA,25,4
+WOODSMAN,25,2
+Yzy,25,2
+Other brands,17215,15
+Not stated,20773,7
